@@ -1634,14 +1634,17 @@ print(dictionary.keys())'''
 # print(system())
 # print(version())
 
-from platform import python_implementation,python_version_tuple
-print(python_implementation())
-print(python_version_tuple)
+# from platform import python_implementation,python_version_tuple
+# print(python_implementation())
+# print(python_version_tuple)
 
-for atr in python_version_tuple():
-    print(atr,end="")
-    print(".",end="")
+# for atr in python_version_tuple():
+#     print(atr,end="")
+#     print(".",end="")
 
+for i in range(1,4):
+    for j in range(1,4):
+        print(i,j)
     
 
 
