@@ -1642,10 +1642,34 @@ print(dictionary.keys())'''
 #     print(atr,end="")
 #     print(".",end="")
 
-for i in range(1,4):
-    for j in range(1,4):
-        print(i,j)
+# for i in range(1,4):
+#     for j in range(1,4):
+#         print(i,j)
     
+# Number Guessing Game
+# Situation: Create a guessing game.
+# Requirements:
+# - Store a secret number (1–50).
+# - Give the user 5 attempts.
+# - Display "Too High" or "Too Low".
+# - Display success if guessed correctly.
+# - Display the correct number if all attempts fail.
+# Concepts: Random module, loops, conditions.
+# import random
+# num = random.randint(1,50)
+# attempts = 0
+# while attempts < 5:
+#     secret_number = int(input("Enter number : "))
+#     attempts += 1
+#     print("you have attempted 5 times!")
+#     if secret_number > num:
+#         print("Too high")
+    
+#     elif secret_number < num:
+#         print("Too low")
+#     elif secret_number == num:
+#         print("succes")
+#         break
 
 
 
