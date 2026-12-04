@@ -1671,7 +1671,52 @@ print(dictionary.keys())'''
 #         print("succes")
 #         break
 
+# class MyFirstClass:
+#     pass
 
+# myFirstClassobj = MyFirstClass()
+# print("myFirstClassobj : ", myFirstClassobj)
+# print("type(myFirstClassobj) ", type(myFirstClassobj))
+
+#Most important 
+#------********---------------
+# () calls the constructor of the class
+# MyFirstClass - tells, which data type's object should be created
+# MyFirstClass() - collectovely creates a object and stores on a mememory address
+# = The memory address is given to the variable on left using assignment operator
+# myFirstClassObj is the variable sotring the object location, so this can be called as
+# an object now.
+#------********---------------
+
+# stack = []
+# def push(v1):
+#     stack.append(v1)
+# def pop():
+#     val = stack[-1]
+#     del stack[-1]
+#     return val
+
+# push(3)
+# print(stack)
+# push(2)
+# print(stack)
+# push(1)
+# print(stack)
+# print(pop())
+# print(stack)
+# print(pop())
+# print(stack)
+# print(pop())
+# print(stack)
+
+class Stack:
+    def __init__(self):
+        print("This is constructor from stack!")
+        pass
+
+print("-------------------")
+stackobj = Stack()
+print("-------------------")
 
 
 
