@@ -1709,15 +1709,94 @@ print(dictionary.keys())'''
 # print(pop())
 # print(stack)
 
+# class Stack:
+#     def __init__(self):
+#         print("This is constructor from stack!")
+#         pass
+
+# print("-------------------")
+# stackobj = Stack()
+# print("-------------------")
+
+#try again later one more 
+# class Stack:
+#     def__init__(self):
+#         print("This is constructor from stack!")
+#         self.stack_list = []
+
+
+# stack = Stack()
+# print(stack.stck_list)
+# print("Length of stack : ", len(stack.stack_lit))
+
 class Stack:
     def __init__(self):
         print("This is constructor from stack!")
-        pass
+        self.stack_list = []
 
-print("-------------------")
-stackobj = Stack()
-print("-------------------")
+    def push(self,item):
+        self.stack_list.append(item)
+
+    def pop(self):
+        deleted = self.stack_list[-1]
+        del self.stack_list[-1]
+        return deleted
+    def print(self):
+        print(f"stack : {self.stack_list} Length : {len(self.stack_list)}")
+
+stack = Stack()
+# print(stack.stack_list)
+# print(len(stack.stack_list))
+stack.print()
 
 
+stack.push(10)
+stack.push(20)
+stack.push(30)
+# print(stack.stack_list)
+# print(len(stack.stack_list))
+stack.print()
+
+val = stack.pop()
+# print(stack.stack_list)
+# print(len(stack.stack_list))
+stack.print
 
 
+stack1 = Stack()
+stack1.push(stack.pop())
+# print(stack1.stack_list)
+# print("Length of stack ", len(stack1.stack_list))
+stack.print()
+
+# print(stack.stack_list)
+# print("length of list",len(stack.stack_list))
+stack.print()
+
+
+class Addingstack(Stack):
+    def __init__(self):
+        super().__init__()
+        self.__sum = 0
+
+    def gotSum(self):
+        return self.__sum
+
+    def push(self, item):
+        self.__sum += item
+        return super().push(item)
+
+    def pop(self):
+        item = self.stack_list[-1]
+        self.__sum -= item
+        return super().pop()
+    
+newAddingStackobj = Addingstack()
+newAddingStackobj.push(100)
+newAddingStackobj.push(200)
+newAddingStackobj.push(300)
+newAddingStackobj.print()
+print(newAddingStackobj.gotSum())
+newAddingStackobj.pop()
+newAddingStackobj.print()
+print(newAddingStackobj.gotSum())
