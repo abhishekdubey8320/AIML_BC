@@ -1729,83 +1729,118 @@ print(dictionary.keys())'''
 # print(stack.stck_list)
 # print("Length of stack : ", len(stack.stack_lit))
 
-class Stack:
-    def __init__(self):
-        print("This is constructor from stack!")
-        self.stack_list = []
+# class Stack:
+#     def __init__(self):
+#         print("This is constructor from stack!")
+#         self.stack_list = []
 
-    def push(self,item):
-        self.stack_list.append(item)
+#     def push(self,item):
+#         self.stack_list.append(item)
 
-    def pop(self):
-        deleted = self.stack_list[-1]
-        del self.stack_list[-1]
-        return deleted
-    def print(self):
-        print(f"stack : {self.stack_list} Length : {len(self.stack_list)}")
+#     def pop(self):
+#         deleted = self.stack_list[-1]
+#         del self.stack_list[-1]
+#         return deleted
+#     def print(self):
+#         print(f"stack : {self.stack_list} Length : {len(self.stack_list)}")
 
-stack = Stack()
-# print(stack.stack_list)
-# print(len(stack.stack_list))
-stack.print()
-
-
-stack.push(10)
-stack.push(20)
-stack.push(30)
-# print(stack.stack_list)
-# print(len(stack.stack_list))
-stack.print()
-
-val = stack.pop()
-# print(stack.stack_list)
-# print(len(stack.stack_list))
-stack.print
+# stack = Stack()
+# # print(stack.stack_list)
+# # print(len(stack.stack_list))
+# stack.print()
 
 
-stack1 = Stack()
-stack1.push(stack.pop())
-# print(stack1.stack_list)
-# print("Length of stack ", len(stack1.stack_list))
-stack.print()
+# stack.push(10)
+# stack.push(20)
+# stack.push(30)
+# # print(stack.stack_list)
+# # print(len(stack.stack_list))
+# stack.print()
 
-# print(stack.stack_list)
-# print("length of list",len(stack.stack_list))
-stack.print()
+# val = stack.pop()
+# # print(stack.stack_list)
+# # print(len(stack.stack_list))
+# stack.print
 
 
-class Addingstack(Stack):
-    def __init__(self):
-        super().__init__()
-        self.__sum = 0
+# stack1 = Stack()
+# stack1.push(stack.pop())
+# # print(stack1.stack_list)
+# # print("Length of stack ", len(stack1.stack_list))
+# stack.print()
 
-    def gotSum(self):
-        return self.__sum
+# # print(stack.stack_list)
+# # print("length of list",len(stack.stack_list))
+# stack.print()
 
-    def push(self, item):
-        self.__sum += item
-        return super().push(item)
 
-    def pop(self):
-        item = self.stack_list[-1]
-        self.__sum -= item
-        return super().pop()
+# class Addingstack(Stack):
+#     def __init__(self):
+#         super().__init__()
+#         self.__sum = 0
+
+#     def gotSum(self):
+#         return self.__sum
+
+#     def push(self, item):
+#         self.__sum += item
+#         return super().push(item)
+
+#     def pop(self):
+#         item = self.stack_list[-1]
+#         self.__sum -= item
+#         return super().pop()
     
-newAddingStackobj = Addingstack()
-newAddingStackobj.push(100)
-newAddingStackobj.push(200)
-newAddingStackobj.push(300)
-newAddingStackobj.print()
-print(newAddingStackobj.gotSum())
-newAddingStackobj.pop()
-newAddingStackobj.print()
-print(newAddingStackobj.gotSum())
+# newAddingStackobj = Addingstack()
+# newAddingStackobj.push(100)
+# newAddingStackobj.push(200)
+# newAddingStackobj.push(300)
+# newAddingStackobj.print()
+# print(newAddingStackobj.gotSum())
+# newAddingStackobj.pop()
+# newAddingStackobj.print()
+# print(newAddingStackobj.gotSum())
 
-newAddingStackobj.a = 20
+# newAddingStackobj.a = 20
 
-print(f"newAddingStackobj.a: {newAddingStackobj.a}")
-# del newAddingStackobj.a
+# print(f"newAddingStackobj.a: {newAddingStackobj.a}")
+# # del newAddingStackobj.a
+# # print(f"newAddingStackobj.a: {newAddingStackobj.a}")
+
+# newAddingStackobj.a = 40
 # print(f"newAddingStackobj.a: {newAddingStackobj.a}")
 
-newAddingStackobj.a = 40
-print(f"newAddingStackobj.a: {newAddingStackobj.a}")
+# print("obj__dict__ : ", newAddingStackobj.__dict__)
+
+
+class student:
+    __count = 0
+    def __init__(self,name= "",age=0):
+        if name == "":
+            name = "EmptyName"
+        student.__count += 1
+        self.name = name
+        self.age = age
+
+    def print(self):
+        print(f"Name : {self.name}, Age : {self.age}")
+
+
+ankit = student("Ankit",20)
+# ankit.name = "Ankit"
+# ankit.age = 20
+
+
+print(ankit.__dict__)
+print(f"Studnet created: {ankit._student__count}")
+
+abhishek = student("Abhishek",21)
+# abhishek.name = "Abhishek"
+# abhishek.age = 21
+
+print(abhishek.__dict__)
+print(f"Studnet created: {abhishek._student__count}")
+print(student.__dict__)
+
+mayur = student()
+print(mayur.__dict__)
