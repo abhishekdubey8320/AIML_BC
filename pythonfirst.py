@@ -1800,3 +1800,12 @@ print(newAddingStackobj.gotSum())
 newAddingStackobj.pop()
 newAddingStackobj.print()
 print(newAddingStackobj.gotSum())
+
+newAddingStackobj.a = 20
+
+print(f"newAddingStackobj.a: {newAddingStackobj.a}")
+# del newAddingStackobj.a
+# print(f"newAddingStackobj.a: {newAddingStackobj.a}")
+
+newAddingStackobj.a = 40
+print(f"newAddingStackobj.a: {newAddingStackobj.a}")
