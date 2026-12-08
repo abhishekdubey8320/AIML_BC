@@ -1709,6 +1709,8 @@ print(dictionary.keys())'''
 # print(pop())
 # print(stack)
 
+#=============================================================================
+#=========================Class=============================================
 # class Stack:
 #     def __init__(self):
 #         print("This is constructor from stack!")
@@ -1813,11 +1815,44 @@ print(dictionary.keys())'''
 # print("obj__dict__ : ", newAddingStackobj.__dict__)
 
 
+# class student:
+#     __count = 0
+#     def __init__(self,name= "",age=0):
+#         if name == "":
+#             name = "EmptyName"
+#         student.__count += 1
+#         self.name = name
+#         self.age = age
+
+#     def print(self):
+#         print(f"Name : {self.name}, Age : {self.age}")
+
+
+# ankit = student("Ankit",20)
+# # ankit.name = "Ankit"
+# # ankit.age = 20
+
+
+# # print(ankit.__dict__)
+# print(f"Studnet created: {ankit._student__count}")
+
+# abhishek = student("Abhishek",21)
+# # abhishek.name = "Abhishek"
+# # abhishek.age = 21
+
+# print(abhishek.__dict__)
+# print(f"Studnet created: {abhishek._student__count}")
+# print(student.__dict__)
+
+# mayur = student()
+# print(mayur.__dict__)
+
+
 class student:
     __count = 0
     def __init__(self,name= "",age=0):
-        if name == "":
-            name = "EmptyName"
+        # if name == "":
+        #     name = "EmptyName"
         student.__count += 1
         self.name = name
         self.age = age
@@ -1827,8 +1862,8 @@ class student:
 
 
 ankit = student("Ankit",20)
-# ankit.name = "Ankit"
-# ankit.age = 20
+ankit.name = "Ankit"
+ankit.age = 20
 
 
 print(ankit.__dict__)
@@ -1841,6 +1876,8 @@ abhishek = student("Abhishek",21)
 print(abhishek.__dict__)
 print(f"Studnet created: {abhishek._student__count}")
 print(student.__dict__)
-
-mayur = student()
-print(mayur.__dict__)
+try :
+    mayur = student()
+    print(mayur.__dict__)
+except :
+    print("The mayur objet is not created yet!")
