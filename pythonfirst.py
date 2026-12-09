@@ -1881,3 +1881,18 @@ try :
     print(mayur.__dict__)
 except :
     print("The mayur objet is not created yet!")
+
+
+#hashattr
+print("Is name existing in ankit object",hasattr(ankit,"name"))
+
+if hasattr(ankit,"name"):
+    print("Name : ",ankit.name)
+else :
+    print("Name does not exist for ankit!")
+
+if hasattr(ankit,"abc"):
+    print("Name : ",ankit.name)
+else :
+    print("Name does not exist for ankit!")
+    
