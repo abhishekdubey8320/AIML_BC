@@ -1848,51 +1848,143 @@ print(dictionary.keys())'''
 # print(mayur.__dict__)
 
 
-class student:
-    __count = 0
-    def __init__(self,name= "",age=0):
-        # if name == "":
-        #     name = "EmptyName"
-        student.__count += 1
-        self.name = name
-        self.age = age
+# class student:
+#     __count = 0
+#     def __init__(self,name= "",age=0):
+#         # if name == "":
+#         #     name = "EmptyName"
+#         student.__count += 1
+#         self.name = name
+#         self.age = age
 
-    def print(self):
-        print(f"Name : {self.name}, Age : {self.age}")
-
-
-ankit = student("Ankit",20)
-ankit.name = "Ankit"
-ankit.age = 20
+#     def print(self):
+#         print(f"Name : {self.name}, Age : {self.age}")
 
 
-print(ankit.__dict__)
-print(f"Studnet created: {ankit._student__count}")
-
-abhishek = student("Abhishek",21)
-# abhishek.name = "Abhishek"
-# abhishek.age = 21
-
-print(abhishek.__dict__)
-print(f"Studnet created: {abhishek._student__count}")
-print(student.__dict__)
-try :
-    mayur = student()
-    print(mayur.__dict__)
-except :
-    print("The mayur objet is not created yet!")
+# ankit = student("Ankit",20)
+# ankit.name = "Ankit"
+# ankit.age = 20
 
 
-#hashattr
-print("Is name existing in ankit object",hasattr(ankit,"name"))
+# print(ankit.__dict__)
+# print(f"Studnet created: {ankit._student__count}")
 
-if hasattr(ankit,"name"):
-    print("Name : ",ankit.name)
-else :
-    print("Name does not exist for ankit!")
+# abhishek = student("Abhishek",21)
+# # abhishek.name = "Abhishek"
+# # abhishek.age = 21
 
-if hasattr(ankit,"abc"):
-    print("Name : ",ankit.name)
-else :
-    print("Name does not exist for ankit!")
+# print(abhishek.__dict__)
+# print(f"Studnet created: {abhishek._student__count}")
+# print(student.__dict__)
+# try :
+#     mayur = student()
+#     print(mayur.__dict__)
+# except :
+#     print("The mayur objet is not created yet!")
+
+
+# #hashattr
+# print("Is name existing in ankit object",hasattr(ankit,"name"))
+
+# if hasattr(ankit,"name"):
+#     print("Name : ",ankit.name)
+# else :
+#     print("Name does not exist for ankit!")
+
+# if hasattr(ankit,"abc"):
+#     print("Name : ",ankit.name)
+# else :
+#     print("Name does not exist for ankit!")
     
+# class myclass:
+#     def __init__(self):
+#         self.a = 0
+
+
+#     def method(self,b):
+#         print("Method is executed for a ", self.a)
+#         self.b = b
+#         print("b",self.b)
+#         self.a = self.a + self.b
+#         print("a",self.a)
+#         self.second_method()
+
+#     def second_method(self):
+#         print("From second method!")
+
+#     def visible(self):
+#         print("visible!")
+#     def __hidden(self):
+#         print("hidden!")
+
+
+# obj = myclass()
+# obj.a = 10
+# obj.method(1)
+# obj
+
+# obj1 = myclass()
+# obj1.a = 1000
+# obj.method(2)
+
+# obj.visible()
+
+# print(obj.__module__)
+# print(myclass.__module__)
+
+# try:
+#     obj.__hidden()
+# except :
+#     print("Failed to call hidden method")
+# finally:
+#     obj._myclass.__hidden()
+
+# print(obj.__dict__)
+# print(  myclass.__dict__)
+
+# print(myclass.__name__)
+# print(type(obj).__name__)
+
+# class SuperOne:
+#     pass
+# class SuperTwo:
+#     pass
+
+# class Sub(SuperOne,SuperTwo):
+#     pass
+
+# print(SuperOne.__bases__)
+# print(SuperTwo.__bases__)
+# print(Sub.__base__)
+
+
+# def printBases(cls):
+#     print('(',end=" ")
+#     for x in cls.__bases__:
+#         print(x.__name__,end=" ")
+#     print(')')
+
+# printBases(SuperOne)
+# printBases(SuperTwo)
+# printBases(Sub)
+
+class Myclass:
+    pass
+obj = Myclass()
+obj.a = 1
+obj.b = 2
+obj.i = 3
+obj.ireal = 3.5
+obj.integer = 4
+obj.z = 5
+
+def incIntsI(obj):
+    for name in obj.__dict__.keys():
+        if name.startswith('i'):
+            val = getattr(obj,name)
+            if isinstance(val,int):
+                setattr(obj,name,val + 1)
+
+print(obj.__dict__)
+incIntsI(obj)
+print(obj.__dict__)
