@@ -5,16 +5,28 @@ def account_creation():
     print("Operation chosen: Account Creation")
     print("In order to create an Account for you, please enter below details:")
     full_name = input("Enter your full name : ")
-    contact_number = input("Enter your contact number : ")
-    email_id  = input("Enter your email id : ")
+    while True :
+        contact_number = input("Enter your contact number : ")
+        if len(contact_number) > 10 or len(contact_number) < 10:
+            print("Invalid phone number,Try Again!")
+        else : 
+            break
+    while True:
+        email_id  = input("Enter your email id : ")
+        if "@" not in email_id:
+            print("Invalid email id,Try Again!")
+        else :
+            break
     age = int(input("Enter your age : "))
     security_pin = input("Enter securrity pin : ")
 
     def generate_account_number():
         account_number = random.randint(100000,999999)
         return account_number
+    
+    account  = generate_account_number()
     print("Your account is created now, Please note down your account number and remember you Security Pin.")
-    print("Account Number : ", generate_account_number())
+    print("Account Number : ", account)
     print("---------------------------------------------")
     
     #Store account details 
@@ -22,7 +34,7 @@ def account_creation():
     account_details["Contact Number"] = contact_number
     account_details["Email Id"] = email_id
     account_details["Age"] = age
-    account_details["Account Number"] = generate_account_number()
+    account_details["Account Number"] = account
     #print("Account Details : ", account_details)
     print("Account Details : ")
     for key,value in account_details.items():
@@ -36,14 +48,13 @@ def account_creation():
 def welcome_menu():
     
     print("Welcome to Bank Simulator Project!!")
-    print("   ")
     print("------------------------------------------")
     print("1. Account creation")
     print("2. Login")
     print("3. Help & Feedback")    
     print("4. Exit")
     print("------------------------------------------")
-    print("   ")
+    
     
 
     while True:
