@@ -21,3 +21,88 @@
 #         print("Valid")
 #         break
 #=====================================================================================
+
+# def account_creation():
+#     account_details = {}
+#     pin = input("Enter your pin : ")
+
+#     account_details["pin"] = pin
+#     return account_details
+
+
+
+# def login():
+    
+#     enter_pin = input("Enter your pin : ")
+#     if enter_pin == pin :
+#         print("logged in successfully!")
+
+# def account_creation():
+#     account_details = {}
+
+#     pin = input("Enter your PIN: ")
+
+#     account_details["Pin"] = pin
+
+#     return account_details
+
+
+# def login(account_details):
+
+#     enter_pin = input("Enter your PIN: ")
+
+#     if enter_pin == account_details["Pin"]:
+#         print("Logged in successfully!")
+#     else:
+#         print("Incorrect PIN!")
+
+
+# # Main program
+# result = account_creation()
+
+# login(result)
+
+def account_creation():
+    account_details = {}
+    import random
+    account_number = random.randint(10000,99999)
+    pin = input("Enter pin : ")
+    
+    account_details["Account"] = account_number
+    account_details["Securityp"] = pin
+    print("Account number : ", account_number)
+    return account_details
+
+def login(account_details):
+    while True:
+        account_number_login = input("Enter account number : ")
+        enter_pin = input("Enter pin : ")
+        if (account_number_login == str(account_details["Account"]) and enter_pin == account_details["Securityp"]):
+            print("Loggedin successfully")
+            break
+        else : 
+            print("Invalid credentails!")
+            continue
+        
+
+
+
+
+def menu():
+    account_details = {}
+    while True:
+        print("Select options below : ")
+        print("1. Account Creation")
+        print("2. Login")
+        options = input("Select options : ")
+        if options == "1":
+             account_details = account_creation()
+             continue
+        elif options == "2":
+            if account_details:
+                login(account_details)
+            else:
+                print("Please create an account first!")
+        else:
+            break
+menu()
