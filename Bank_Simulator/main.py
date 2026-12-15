@@ -54,7 +54,20 @@ def login(account_details):
         print("Login successful!")
     else : 
         print("Invalid account number or pin!")
+    print("---------------------------------------------------------")
+    print("---------------------------------------------------------")
+    print("Account Dashbaord : ")
+    print("1. Deposite Money")
+    print("2. Withdraw money")
+    print("3. Transfer money")
+    print("4. Check Account Balance")
+    print("5. Account Statemen")
+    print("6. Update User details")
+    print("7. Change PIN ")
+    print("8. Service requests ")
+    print("9. Logout ")
 
+    choose = input("Please choose an option based on what you need to do : ")
 
 
 
@@ -82,11 +95,16 @@ def welcome_menu():
                 continue
             elif options == "2":
                 if account_details:
+                    print("Please create an account first!")
                     login(account_details)
                     continue
                 else : 
-                    print("Please create an account first!")
+                    login(account_details)
+                    continue
                     
+            elif options == "4":
+                print("Thanks you choosing this!")
+                break      
             else:
                 print("Invalid option! Please choose a valid option.")
                 continue
