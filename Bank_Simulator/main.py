@@ -1,6 +1,10 @@
 #Account Creation
 def account_creation():
     import random
+    global full_name
+    global email_id
+    global age
+    global account_details
     account_details = {}
     print("Operation chosen: Account Creation")
     print("In order to create an Account for you, please enter below details:")
@@ -45,29 +49,113 @@ def account_creation():
     
 def login(account_details):
     #pass
-    
-    print("Operation chosen: Login")
-    print("Please enter you Account number and Security Pin to Login:")
-    account_number_login = input("Enter your Account Number : ")
-    pin = input("Enter your pin : ")
-    if (account_number_login == str(account_details["Account Number"]) and pin == account_details["Security Pin"]):
-        print("Login successful!")
-    else : 
-        print("Invalid account number or pin!")
+    global current_balance
+    global initial_balance
+    initial_balance = 5000
+    global statement
+    statement = {}
+    while True:
+        print("Operation chosen: Login")
+        print("Please enter you Account number and Security Pin to Login:")
+        account_number_login = input("Enter your Account Number : ")
+        pin = input("Enter your pin : ")
+        if (account_number_login == str(account_details["Account Number"]) and pin == account_details["Security Pin"]):
+            print("Login successful!")
+            break
+        else : 
+            print("Invalid account number or pin!")
+            continue
     print("---------------------------------------------------------")
     print("---------------------------------------------------------")
     print("Account Dashbaord : ")
-    print("1. Deposite Money")
+    print("1. Deposit Money")
     print("2. Withdraw money")
     print("3. Transfer money")
     print("4. Check Account Balance")
-    print("5. Account Statemen")
+    print("5. Account Statement")
     print("6. Update User details")
     print("7. Change PIN ")
     print("8. Service requests ")
     print("9. Logout ")
+    while True:
+        choose = input("Please choose an option based on what you need to do : ")
+        if choose == "1":
+            print("---------------------------------------------------------")
+            print("Operation chosen: Deposit ")
+            enter_deposit_amount = float(input("Enter deposit amount : "))
+            current_balance = initial_balance +  enter_deposit_amount
+            print("Deposit successfully!")
+            print(f"Deposit Amount : {enter_deposit_amount}")
+            print(f"Current Balance : {current_balance}")
+            continue
+        elif choose == "2":
+            print("---------------------------------------------------------")
+            print("Operation chosen: Withdraw money")
+            enter_withdraw_amount = float(input("Enter withdrawal amount : "))
+            current_balance -= enter_withdraw_amount
+            print("Withdraw successfully!")
+            print(f"Withdraw Amount : {enter_withdraw_amount}")
+            print(f"Current Balance : {current_balance}")
+        elif choose == "3":
+            print("---------------------------------------------------------")
+            print("Operation chosen: Transfer money")
+            enter_transfer_account = input("Enter account number to transfer money : ")
+            transfer_amount = float(input("Enter transfer amount : "))
+            if transfer_amount < current_balance:
+                current_balance -=transfer_amount
+                print("Transfer successfully!")
+                print(f"Transfer Amount : {transfer_amount}")
+                print(f"Current Balance : {current_balance}")
+            else : 
+                print("Insufficient balane!")
+                continue
+        elif choose == "4":
+            print("---------------------------------------------------------")
+            print("Operation chosen: Check Account Balance")
+            print(f"Available Balance : {current_balance}")
+        elif choose == "5":
+             print("---------------------------------------------------------")
+             print("Operation chosen: Account Statement")
+             statement["Initial Balance"] = initial_balance
+             statement["Deposit"] = enter_deposit_amount
+             statement["Withdraw"] = enter_withdraw_amount
+             statement["Current Balance"] =current_balance
+             statement["Transfer Money"] = transfer_amount
+             for key, value in statement.items():
+                 print(key,":   ",value)
+        elif choose == "6":
+            print("---------------------------------------------------------")
+            print("Operation chosen: Update User details")
+            update_full_name = input("Enter updated fullname : ")
+            update_contact_number = input("Enter updated mobile number : ")
+            update_email_id = input("Enter updated email id : ")
+            update_age = input("Enter updated age : ")
+            account_details["Full Name"]  = update_full_name
+            account_details["Contact Number"]  = update_contact_number
+            account_details["Email Id"]  =  update_email_id
+            account_details["Age"] = update_age
+            print("Your account detail has been updated!")
+            print("Updated Account Details : ")
+            for key,value in account_details.items():
+                print(key,": ",value)
 
-    choose = input("Please choose an option based on what you need to do : ")
+            
+        elif choose == "7":
+            print("---------------------------------------------------------")
+            print("Operation chosen: Change PIN")
+            update_pin = input("Enter your pin for udate :" )
+            account_details["Security Pin"] =  update_pin
+            print("Account pin has been updated!")
+            
+            pass
+        elif choose == "8":
+            pass
+        elif choose == "9":
+            pass
+        
+        else : 
+            print("Invalid options selected,Try Again!")
+            continue
 
 
 
