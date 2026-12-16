@@ -2056,3 +2056,116 @@ object_3.val += 1
 #         self.wheelNumber = 0
 
 # car = LandVehicle()
+
+# class Vehicle:
+#     def __init__(self):
+#         self.type = ""
+#         self.registration = ""
+
+#     def __str__(self):
+#         return f"Type: {self.type},Registration: {self.registration}"
+
+# class Landvehicle(Vehicle):
+#     def __init__(self):
+#         Vehicle.__init__(self)
+#         self.wheelNumber  = 0
+
+#     def __str__(self):
+#         return super().__str__()+f"Wheels: {self.wheelNumber}!"
+
+# car = Landvehicle()
+# car.type = "Road"
+# car.registration = "xdfi88899"
+# car.wheelNumber = 4
+
+# print(car)
+
+# class Level1:
+#     variable_1 = 100
+#     def __init__(self):
+#         self.var_1 = 101
+#     def fun_1(self):
+#         return 102
+
+# class Level2(Level1):
+#     variable_2 = 200
+#     def __init__(self):
+#         super().__init__()
+#         self.var_2 = 201
+#     def fun_2(self):
+#         return 202
+
+# class Level3(Level2):
+#     variable_3 = 300
+#     def __init__(self):
+#         super().__init__()
+#         self.var_3 = 301
+#     def fun_3(self):
+#         return 302
+
+# obj = Level3()
+# print(obj.variable_1,obj.var_1,obj.fun_1)
+# print(obj.variable_2,obj.var_2,obj.fun_2)
+# print(obj.variable_3,obj.var_3,obj.fun_3)
+
+# class SuperA:
+#     var_a = 10
+#     def fun_a(self):
+#         return 11
+
+# class SuperB:
+#     var_b = 20
+#     def fun_b(self):
+#         return 21
+# class Sub(SuperA,SuperB):
+#     pass
+
+# obj = Sub()
+# print(obj.var_a,obj.fun_a())
+# print(obj.var_b,obj.fun_b())
+
+# #overriding 
+# class Level1:
+#     var = 100
+#     def fun(self):
+#         return 101
+
+# class Level2(Level1):
+#     var = 200
+#     def fun(self):
+#         return 201
+# class Level3(Level2):
+#     pass
+# obj = Level3()
+# print(obj.var,obj.fun())
+
+# class Left:
+#     var = "L"
+#     var_left = "LL"
+#     def fun(self):
+#         return "Left"
+# class Right:
+#     var = "R"
+#     var_right = "RR"
+#     def fun(self):
+#         return "Right"
+# class Sub(Left,Right):
+#     pass
+# obj1 = Sub()
+# print(obj1.var,obj1.var_left,obj1.var_right,obj1.fun())
+
+class One:
+    def do_it(self):
+        print("do_it from One")
+
+    def doanything(self):
+        self.do_it()
+
+class Two(One):
+    def do_it(self):
+        print("do_it from Two")
+
+one = One()
+two = Two()
+one.doanything()
+two.doanything
