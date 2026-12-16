@@ -2045,14 +2045,14 @@ object_3.val += 1
 # string_1 += "lamb"
 # print(string_1 == string_2,string_1 is string_2)
 
-class Vehicle:
-    def __init__(self):
-        self.type = " "
-        self.registration = ""
+# class Vehicle:
+#     def __init__(self):
+#         self.type = " "
+#         self.registration = ""
 
-class LandVehicle(Vehicle):
-    def __init__(self):
-        super().__init__()
-        self.wheelNumber = 0
+# class LandVehicle(Vehicle):
+#     def __init__(self):
+#         super().__init__()
+#         self.wheelNumber = 0
 
-car = LandVehicle()
+# car = LandVehicle()
