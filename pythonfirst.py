@@ -1984,7 +1984,75 @@ print(dictionary.keys())'''
 #             val = getattr(obj,name)
 #             if isinstance(val,int):
 #                 setattr(obj,name,val + 1)
-
+#print("",obj.__dict__.keys())
 # print(obj.__dict__)
 # incIntsI(obj)
 # print(obj.__dict__)
+
+# class Star:
+#     def __init__(self,name,galaxy):
+#         self.name = name
+#         self.galaxy = galaxy
+
+#     def __str__(self):
+#         return f"Name : {self.name}, Galaxy : {self.galaxy}"
+
+# myStar = Star("sun", "Milky way")
+# print(myStar)  
+
+class  Vehicle:
+    pass
+class LandVehicle(Vehicle):
+    pass
+class TrackedVehicle(LandVehicle):
+    pass
+
+# for cls1 in [Vehicle,LandVehicle,TrackedVehicle]:
+#     for cls2 in [Vehicle,LandVehicle,TrackedVehicle]:
+#         print(issubclass(cls1,cls2), end=" ")
+#     print()
+
+# my_vihcle = Vehicle()
+# my_land_vehicle = LandVehicle()
+# my_tracked_vehicle = TrackedVehicle()
+
+# for obj in [my_vihcle,my_land_vehicle,my_tracked_vehicle]:
+#     for cls in [Vehicle,LandVehicle,TrackedVehicle]:
+#         print(isinstance(obj,cls), end="\t")
+#     print()
+
+class SampleClass:
+    def __init__(self,val):
+        self.val = val
+
+object_1  = SampleClass(0)
+object_2  = SampleClass(2)
+
+object_3 = object_1
+
+object_3 = object_1
+
+object_3.val += 1
+
+# print(object_1 is object_2)
+# print(object_2 is object_3)
+# print(object_3 is object_1)
+
+# print(object_1.val,object_2.val,object_3.val)
+
+# string_1 = "Mary had a little"
+# string_2 =  "Mary had a littlen lamb"
+# string_1 += "lamb"
+# print(string_1 == string_2,string_1 is string_2)
+
+class Vehicle:
+    def __init__(self):
+        self.type = " "
+        self.registration = ""
+
+class LandVehicle(Vehicle):
+    def __init__(self):
+        super().__init__()
+        self.wheelNumber = 0
+
+car = LandVehicle()
