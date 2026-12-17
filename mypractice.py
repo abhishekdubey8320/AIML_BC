@@ -239,4 +239,154 @@
 # ah.withdraw(4000)
 
 # print(ah.balance)
-#===============================================================================
+#===========================================================================================
+# class Bankaccount:
+#     def __init__(self,balance):
+#         self.__balance = self.balance
+
+#     def deposit(self,amount):
+#         if amount > 0 :
+#             self.__balance += amount
+
+#     def get_balance(self):
+#         return self.__balance
+
+# ah = Bankaccount(50000)
+
+# ah.deposit(35000)
+
+# print(ah.get_balance())
+        
+# class Employee:
+#     def __init__(self,name):
+#         self.name = name
+
+#     def display(self):
+#         print(self.name)
+
+
+# class Tester(Employee):
+#     def test(self):
+#         print("Testing application")
+
+
+# em = Tester("Rahul")
+
+# em.display()
+
+# em.test()
+        
+# class Bank:
+#     def __init__(self,salary):
+#          self.salary = salary
+        
+#     def display(self,name):
+#         print(name)
+
+# b = Bank(5000)
+# print(b.salary)
+# b.display("Rahul")
+
+# class Student:
+#     def __init__(self,name,rollnumber,marks):
+#         self.name = name
+#         self.rollnumber = rollnumber
+#         self.marks = marks
+
+#     def display(self):
+#         print("Name : ",self.name)
+#         print("Rollnumber :",self.rollnumber)
+#         print("Marks : ",self.marks)
+
+# st = Student("Abhishek",1234,90)
+
+# st.display()
+#================================================================================
+# class Employee:
+#     def __init__(self,name,monthly_salary):
+#         self.name = name
+#         self.monthly_salary = monthly_salary
+#         self.annual_salary = monthly_salary * 12
+
+#     def display(self):
+#         print("Employee Name :",self.name)
+#         print("Monthly Salary:", self.monthly_salary)
+#         print("Annual Salary:", self.annual_salary)
+
+# em = Employee("Abhishek",50000)
+# em.display()
+        
+# class Rectangle:
+#     def __init__(self,length,width):
+#         self.length = length
+#         self.width = width
+#         self.area = length * width
+#         self.perimeter = 2 * (length + width)
+   
+#     def display(self):
+#         print("Length : ",self.length)
+#         print("Width : ",self.width)
+#         print("Area :",self.area)
+#         print("Perimeter :",self.perimeter)
+
+# cal = Rectangle(20,30)
+# cal1 = Rectangle(40,30)
+# cal.display()
+
+# cal1.display()
+
+# class Mobile:
+#     def __init__(self,brand,model,price):
+#         self.brand = brand
+#         self.model = model
+#         self.price = price
+
+#     def display(self):
+#         print("Brand :",self.brand)
+#         print("Model :",self.model)
+#         print("Price :",self.price)   
+
+# mobile1 = Mobile("Samsumg","S2S",20000)   
+# mobile2 = Mobile("iphone","iphone 16",80000)   
+
+# mobile1.display()
+# mobile2.display()
+        
+# class BankAccount:
+#     def __init__(self,name,balance):
+#         self.name = name 
+#         self.balance = balance
+
+#     def account_details(self):
+#         print("Account Holder:",self.name)
+#         print("Initial Balance:",self.balance)
+
+#     def deposit(self,d_amount):
+#         self.balance += d_amount
+#         print("Deposited:",d_amount)
+#         print("Current balance:",self.balance)
+
+#     def withdraw(self,w_amount):
+#         if w_amount < self.balance:
+#             self.balance -= w_amount
+#             print("Withdraw:",w_amount)
+#             print("Current balance:",self.balance)
+#         else :
+#             print("Insufficient Balance!")
+
+#     def check_balance(self):
+#         print("Current Balance:",self.balance)
+    
+
+# ah = BankAccount("Abhishek",5000)
+# ah.account_details()
+
+# ah.deposit(3000)
+# ah.withdraw(120000)
+# ah.check_balance()
+
+
+#
+
+
+
