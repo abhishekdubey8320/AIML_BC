@@ -385,8 +385,22 @@
 # ah.withdraw(120000)
 # ah.check_balance()
 
+class ShoppingCart:
+    def __init__(self):
+        self.products = {}
 
-#
+    def add_product(self,product_name,price):
+        self.products[product_name] = price
 
+    def display_products(self):
+        for product,price in self.products.items():
+            print(self.products)
 
+    def calculate_bill(self):
+        total = 0
+        for price in self.products.values():
+            total += price
+        return total
 
+    def generate_bill(self):
+        
