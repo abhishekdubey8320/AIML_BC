@@ -404,54 +404,99 @@
 
 #     def generate_bill(self):
 
-class Atm:
-    global pin 
-    pin = "1234"
-    global initial_balance
-    global check_balance
-    initial_balance = 5000
-    def __init__(self):
-        pass
+# class Atm:
+#     global pin 
+#     pin = "1234"
+#     global initial_balance
+#     global check_balance
+#     initial_balance = 5000
+#     def __init__(self):
+#         pass
         
 
-    def verify_pin(self):
-        print("Welcome to ATM")
-        enter_pin= input("Enter your pin : ")
-        if enter_pin == pin:
-            print("Login Successful!")
-            while True:
-                print("1. Check Balance")
-                print("2. Deposit")
-                print("3. Withdraw")
-                print("4. Exit")
-                enter_choice = input("Enter your choice : ")
-                if enter_choice == "1":
-                    check_balance = initial_balance
-                    print("Check Balance : ",check_balance)
+#     def verify_pin(self):
+#         print("Welcome to ATM")
+#         enter_pin= input("Enter your pin : ")
+#         if enter_pin == pin:
+#             print("Login Successful!")
+#             while True:
+#                 print("1. Check Balance")
+#                 print("2. Deposit")
+#                 print("3. Withdraw")
+#                 print("4. Exit")
+#                 enter_choice = input("Enter your choice : ")
+#                 if enter_choice == "1":
+#                     check_balance = initial_balance
+#                     print("Check Balance : ",check_balance)
                     
-                elif enter_choice == "2":
-                    deposit_amount = float(input("Enter deposit amount : "))
-                    check_balance += deposit_amount
-                    print("Deposit Amount : ", deposit_amount)
-                    print("Current Balance :",check_balance)
-                elif enter_choice == "3":
-                    withdraw_amount = float(input("Enter withdraw amount : "))
-                    check_balance -= withdraw_amount
-                    print("Withdraw Amount : ", withdraw_amount)
-                    print("Current Balance :",check_balance)
-                else :
-                    enter_choice = "4"
-                    print("Thank you for choosing!")
-                    break
+#                 elif enter_choice == "2":
+#                     deposit_amount = float(input("Enter deposit amount : "))
+#                     check_balance += deposit_amount
+#                     print("Deposit Amount : ", deposit_amount)
+#                     print("Current Balance :",check_balance)
+#                 elif enter_choice == "3":
+#                     withdraw_amount = float(input("Enter withdraw amount : "))
+#                     check_balance -= withdraw_amount
+#                     print("Withdraw Amount : ", withdraw_amount)
+#                     print("Current Balance :",check_balance)
+#                 else :
+#                     enter_choice = "4"
+#                     print("Thank you for choosing!")
+#                     break
 
-        else : 
-            print("Wrong pin !")
+#         else : 
+#             print("Wrong pin !")
 
-ac = Atm()
-ac.verify_pin()
+# ac = Atm()
+# ac.verify_pin()
                 
+#=====================================================================================
+# Employee Salary Calculator
+# Create an Employee class.
+# Requirements:
+# - Accept employee name, ID and basic salary.
+# - Calculate HRA = 20% of basic salary.
+# - Calculate DA = 10% of basic salary.
+# - Calculate total salary.
+# - Display employee details and salary.
 
+# class Employee:
+#     def __init__(self,name,id,basic_salary):
+#         self.name = name
+#         self.id = id
+#         self.basic_salary = basic_salary
 
+#     def calculate_hra(self):
+#        self.hra = (self.basic_salary * 20 ) / 100
+        
 
+#     def calculate_da(self):
+#         self.da = (self.basic_salary * 10 ) / 100
+        
 
+#     def total_salary(self):
+#         print("Total Salary : ",self.basic_salary + self.hra + self.da)
 
+# em = Employee("Abhishek",102,50000)
+
+# em.calculate_hra()
+# em.calculate_da()
+# em.total_salary()
+#=================================================================================
+# Student Result Management
+# Create a Student class.
+#Requirements:
+# - Accept student name and marks in 5 subjects.
+# - Calculate total marks.
+# - Calculate percentage.
+# - Assign grades:
+#   - 90% or above = A
+#   - 75% or above = B
+#   - 60% or above = C
+#   - Below 60% = D
+
+class Student:
+    def __init__(self,maths,science,english,history,computer):
+        self.maths = maths
+        self.science
+        
