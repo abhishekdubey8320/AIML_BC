@@ -495,8 +495,112 @@
 #   - 60% or above = C
 #   - Below 60% = D
 
-class Student:
-    def __init__(self,maths,science,english,history,computer):
-        self.maths = maths
-        self.science
+# class Student:
+    
+#     def __init__(self,name,maths,science,english,history,computer):
+#         self.name = name
+#         self.maths = maths
+#         self.science = science
+#         self.english = english
+#         self.history = history
+#         self.computer = computer
         
+
+#     def calculate_marks(self):
+#         self.total_marks = self.maths + self.science + self.english + self.history + self.computer
+
+#     def calculate_percentage(self):
+#         self.percentage = self.total_marks / 5
+
+#     def assign_grade(self):
+#         if self.percentage >= 90:
+#             return "A"
+#         elif self.percentage >= 75:
+#             return "B"
+#         elif self.percentage >= 60:
+#             return "C"
+#         else:
+#             return "D"
+
+#     def student_details(self):
+#         print("Student : ",self.name)
+#         print("Total Marks :", self.total_marks)
+#         print("Percentage : ",self.percentage)
+#         print("Grade : ", self.assign_grade())
+
+# student1 = Student("Abhishek",45,76,88,92,53)
+
+# student1.calculate_marks()
+# student1.calculate_percentage()
+# student1.assign_grade()
+# student1.student_details()
+#=========================================================================================
+# ATM Simulator
+# Requirements:
+# - Create a PIN verification system.
+# - Allow maximum 3 incorrect attempts.
+# - Provide deposit, withdrawal and balance-check options.
+# - Store transaction history in a list.
+# - Display transaction history when requested.
+
+class AtmSimulator:
+    
+    def __init__(self,pin,initial_balance):
+        self.pin = pin
+        self.initial_balance = initial_balance
+
+        
+    def pin_verification(self):
+        self.transation_history = {}
+        self.deposit_amount = 0
+        self.withdraw_amount = 0
+        attempts  = 0
+        while attempts < 3:
+            print("Welcome to ATM")
+            enter_pin = input("Enter your pin : ")
+            if enter_pin == self.pin:
+                print("1. Check Balance ")
+                print("2. Deposit ")
+                print("3. Withdraw ")
+                print("4. Transaction History ")
+                print("5. Exit ")
+                choose = input("Enter your choice : ")
+                if choose == "1":
+                    print("Current Balance : ",self.initial_balance)
+                elif choose == "2":
+                    deposit_amount = float(input("Enter deposit amount : "))
+                    self.initial_balance += deposit_amount
+                    self.deposit_amount += deposit_amount
+                    print("Deposit amount : ",deposit_amount)
+                    print("Available balance :",self.initial_balance)
+                elif choose == "3":
+                    withdraw_amount = float(input("Enter withdraw amount : "))
+                    self.initial_balance -= withdraw_amount
+                    self.withdraw_amount += withdraw_amount
+                    print("Deposit amount : ",withdraw_amount)
+                    print("Available balance :",self.initial_balance)
+                    pass
+                elif choose == "4":
+                    self.transation_history["deposite amount"] = self.deposit_amount
+                    self.transation_history["withdraw amount"] = self.withdraw_amount
+                    self.transation_history["Availabel balance"] = self.initial_balance
+                    for key,value in self.transation_history.items():
+                        print(key,":",value)
+                elif choose == "5 ":
+                    print("Thank you choosing this !")
+                    break
+            else :
+                attempts += 1
+                print("Invalid pin !")
+                print("Remaning attempts : ", 3 - attempts)
+            ask = input("Do you want to continue (yes/no) : ")
+            if ask == "yes" :
+                continue
+            elif ask == "no":
+                break
+            else :
+                print("Invalid input!")
+                
+
+ac = AtmSimulator("1234",5000)
+ac.pin_verification()
