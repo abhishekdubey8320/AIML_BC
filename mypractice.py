@@ -543,64 +543,100 @@
 # - Store transaction history in a list.
 # - Display transaction history when requested.
 
-class AtmSimulator:
+# class AtmSimulator:
     
-    def __init__(self,pin,initial_balance):
-        self.pin = pin
-        self.initial_balance = initial_balance
+#     def __init__(self,pin,initial_balance):
+#         self.pin = pin
+#         self.initial_balance = initial_balance
 
         
-    def pin_verification(self):
-        self.transation_history = {}
-        self.deposit_amount = 0
-        self.withdraw_amount = 0
-        attempts  = 0
-        while attempts < 3:
-            print("Welcome to ATM")
-            enter_pin = input("Enter your pin : ")
-            if enter_pin == self.pin:
-                print("1. Check Balance ")
-                print("2. Deposit ")
-                print("3. Withdraw ")
-                print("4. Transaction History ")
-                print("5. Exit ")
-                choose = input("Enter your choice : ")
-                if choose == "1":
-                    print("Current Balance : ",self.initial_balance)
-                elif choose == "2":
-                    deposit_amount = float(input("Enter deposit amount : "))
-                    self.initial_balance += deposit_amount
-                    self.deposit_amount += deposit_amount
-                    print("Deposit amount : ",deposit_amount)
-                    print("Available balance :",self.initial_balance)
-                elif choose == "3":
-                    withdraw_amount = float(input("Enter withdraw amount : "))
-                    self.initial_balance -= withdraw_amount
-                    self.withdraw_amount += withdraw_amount
-                    print("Deposit amount : ",withdraw_amount)
-                    print("Available balance :",self.initial_balance)
-                    pass
-                elif choose == "4":
-                    self.transation_history["deposite amount"] = self.deposit_amount
-                    self.transation_history["withdraw amount"] = self.withdraw_amount
-                    self.transation_history["Availabel balance"] = self.initial_balance
-                    for key,value in self.transation_history.items():
-                        print(key,":",value)
-                elif choose == "5 ":
-                    print("Thank you choosing this !")
-                    break
-            else :
-                attempts += 1
-                print("Invalid pin !")
-                print("Remaning attempts : ", 3 - attempts)
-            ask = input("Do you want to continue (yes/no) : ")
-            if ask == "yes" :
-                continue
-            elif ask == "no":
-                break
-            else :
-                print("Invalid input!")
+#     def pin_verification(self):
+#         self.transation_history = {}
+#         self.deposit_amount = 0
+#         self.withdraw_amount = 0
+#         attempts  = 0
+#         while attempts < 3:
+#             print("Welcome to ATM")
+#             enter_pin = input("Enter your pin : ")
+#             if enter_pin == self.pin:
+#                 print("1. Check Balance ")
+#                 print("2. Deposit ")
+#                 print("3. Withdraw ")
+#                 print("4. Transaction History ")
+#                 print("5. Exit ")
+#                 choose = input("Enter your choice : ")
+#                 if choose == "1":
+#                     print("Current Balance : ",self.initial_balance)
+#                 elif choose == "2":
+#                     deposit_amount = float(input("Enter deposit amount : "))
+#                     self.initial_balance += deposit_amount
+#                     self.deposit_amount += deposit_amount
+#                     print("Deposit amount : ",deposit_amount)
+#                     print("Available balance :",self.initial_balance)
+#                 elif choose == "3":
+#                     withdraw_amount = float(input("Enter withdraw amount : "))
+#                     self.initial_balance -= withdraw_amount
+#                     self.withdraw_amount += withdraw_amount
+#                     print("Deposit amount : ",withdraw_amount)
+#                     print("Available balance :",self.initial_balance)
+#                     pass
+#                 elif choose == "4":
+#                     self.transation_history["deposite amount"] = self.deposit_amount
+#                     self.transation_history["withdraw amount"] = self.withdraw_amount
+#                     self.transation_history["Availabel balance"] = self.initial_balance
+#                     for key,value in self.transation_history.items():
+#                         print(key,":",value)
+#                 elif choose == "5 ":
+#                     print("Thank you choosing this !")
+#                     break
+#             else :
+#                 attempts += 1
+#                 print("Invalid pin !")
+#                 print("Remaning attempts : ", 3 - attempts)
+#             ask = input("Do you want to continue (yes/no) : ")
+#             if ask == "yes" :
+#                 continue
+#             elif ask == "no":
+#                 break
+#             else :
+#                 print("Invalid input!")
                 
 
-ac = AtmSimulator("1234",5000)
-ac.pin_verification()
+# ac = AtmSimulator("1234",5000)
+# ac.pin_verification()
+
+# class Library:
+#     books = {}
+#     def __init__(self):
+#         pass
+
+#     def store_books(self):
+#         add_books = input("Enter your book name to add : ")
+
+
+#=================================================================================
+# Student result calculator
+# Concepts: Variables, input, if-else
+# Requirements:
+# - Accept student name.
+# - Accept marks in 3 subjects.
+# - Calculate total and percentage.
+# - Display Pass if all subjects have at least 33 marks; otherwise Fail.
+def student():
+    student_name = input("Enter student name : ")
+    marks1 = float(input("Enter your marks in Maths : "))
+    marks2 = float(input("Enter your marks in Science : "))
+    marks3 = float(input("Enter your marks in English : "))
+    calculate_total = marks1 + marks2 + marks3
+    percentage = calculate_total / 3
+    def result():
+        if marks1 >= 33 and marks2 >= 33 and marks3 >= 33:
+            return "Pass"
+        else : 
+            return "Fail"
+
+    print("Student Name :",student_name)
+    print("Total Marks :",calculate_total)
+    print("Percentage :",percentage)
+    print("Result : ",rang )
+        
