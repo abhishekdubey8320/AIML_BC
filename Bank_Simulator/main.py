@@ -107,7 +107,7 @@ def login(account_details):
         print("7. Change PIN ")
         print("8. Service requests ")
         print("9. Logout ")
-        choose = input("Please choose an option based on what you need to do : ")
+        choose = input("Please choose an option based on what you need to do (1-9): ")
         if choose == "1":
             print("---------------------------------------------------------")
             print("Operation chosen: Deposit ")
@@ -267,7 +267,7 @@ def welcome_menu():
                     print("3.Feedback")
                     print("4.Contact Customer Support")
                     print("5.Back Main menu")
-                    options_helpfeedback = input("Choose the optios for Help & Feedback : ")
+                    options_helpfeedback = input("Choose the options for Help & Feedback (1-5) : ")
                     if options_helpfeedback == "1":
                         print("-" * 65)
                         print("   Ask  Questions   ")
