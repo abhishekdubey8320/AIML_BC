@@ -1,10 +1,17 @@
+global accounts_list
+accounts_list = {}
 #Account Creation
 def account_creation():
     import random
+   
     global full_name
     global email_id
     global age
     global account_details
+    global account
+    global security_pin
+    global initial_balance
+    initial_balance = 5000
     account_details = {}
     print("Operation chosen: Account Creation")
     print("In order to create an Account for you, please enter below details:")
@@ -29,15 +36,25 @@ def account_creation():
 
     def generate_account_number():
         account_number = random.randint(100000,999999)
+        
         return account_number
-    
+
+    accounts_list["account_store"]= generate_account_number()
     account  = generate_account_number()
+    
     print("Your account is created now, Please note down your account number and remember you Security Pin.")
     print("Account Number : ", account)
     print("---------------------------------------------------------")
     print("---------------------------------------------------------")
     
     #Store account details 
+    def create_account(name, balance):
+        account_number = generate_account_number()
+
+        accounts_list[account_number] = {
+            "name": name,
+            "balance": initial_balance
+        }
     account_details["Full Name"] = full_name
     account_details["Contact Number"] = contact_number
     account_details["Email Id"] = email_id
@@ -49,25 +66,30 @@ def account_creation():
         print(key,":",value)
     account_details["Security Pin"] = security_pin
     return account_details
+
     
 def login(account_details):
     #pass
     global current_balance
     global initial_balance
-    initial_balance = 5000
+    
     global statement
     statement = {}
     while True:
-        print("Operation chosen: Login")
-        print("Please enter you Account number and Security Pin to Login:")
-        account_number_login = input("Enter your Account Number : ")
-        pin = input("Enter your pin : ")
-        if (account_number_login == str(account_details["Account Number"]) and pin == account_details["Security Pin"]):
-            print("Login successful!")
-            break
-        else : 
-            print("Invalid account number or pin!")
-            continue
+        try :
+            print("Operation chosen: Login")
+            print("Please enter you Account number and Security Pin to Login:")
+            account_number_login = int(input("Enter your Account Number : "))
+            pin = input("Enter your pin : ")
+            #if (account_number_login == str(account_details["Account Number"]) and pin == account_details["Security Pin"]):
+            if account_number_login == account and pin ==  security_pin:   
+                print("Login successful!")
+                break
+            else : 
+                print("Invalid account number or pin!")
+                #continue
+        except :
+            print("Enter correct account number !")
     print("---------------------------------------------------------")
     
     
@@ -104,16 +126,23 @@ def login(account_details):
         elif choose == "3":
             print("---------------------------------------------------------")
             print("Operation chosen: Transfer money")
-            enter_transfer_account = input("Enter account number to transfer money : ")
-            transfer_amount = float(input("Enter transfer amount : "))
-            if transfer_amount < current_balance:
-                current_balance -=transfer_amount
-                print("Transfer successfully!")
-                print(f"Transfer Amount : {transfer_amount}")
-                print(f"Current Balance : {current_balance}")
-            else : 
-                print("Insufficient balane!")
-                continue
+            while True:
+                enter_transfer_account = input("Enter account number to transfer money : ")
+                #if enter_transfer_account == accounts_list["account_store"]:
+                transfer_amount = float(input("Enter transfer amount : "))
+                if transfer_amount <= current_balance:
+                    current_balance -=transfer_amount
+                    print("Transfer successfully!")
+                    print(f"Transfer Amount : {transfer_amount}")
+                    print(f"Current Balance : {current_balance}")
+                    break
+
+                else : 
+                    print("Insufficient balane!")
+                    continue
+                # else : 
+                #     print("Account number does not exist")   
+                #     continue 
         elif choose == "4":
             print("---------------------------------------------------------")
             print("Operation chosen: Check Account Balance")
@@ -207,16 +236,20 @@ def welcome_menu():
                 print("---------------------------------------------------------")
                 print("                HELP & FEEDBACK              ")
                 while True:
+                    print("-" * 65)
                     print("1.Ask  Questions")
                     print("2.Banking Services Help")
-                    print("3.Back to Main Menu ")
+                    print("3.Feedback")
                     print("4.Contact Customer Support")
+                    print("5.Back Main menu")
                     options_helpfeedback = input("Choose the optios for Help & Feedback : ")
                     if options_helpfeedback == "1":
+                        print("-" * 65)
                         print("   Ask  Questions   ")
                         ask_question = input("Write your question : ")
-                        print("You will get the answer for this,Thank you!")
+                        print("You will be notified the answer for this,Thank you!")
                     elif options_helpfeedback == "2":
+                        print("-" * 65)
                         print("      Banking Services Help        ")
                         print("1.Cheque book issue")
                         print("2.ATM issue")
@@ -224,11 +257,19 @@ def welcome_menu():
                         print("4.Apply for FD")
                         print("5.Apply for RD")
                     elif options_helpfeedback == "3":
-                        break
-                    else : 
+                        enter_feedback = input("Give your feedback for better services : ")
+                        print("Thank you for giving valuable feedback, we will work on it !")
+                    elif options_helpfeedback == "4":
+                        print("-" * 65)
                         print("       Contact Customer Support        ")
                         print("Contact Number : 98383838383/8383838383")
                         print("Email : test123@gmail.com")
+                    elif options_helpfeedback == "5":
+                        break
+                    else :
+                        print("-" * 65)
+                        print("Invalid input,Enter between (1 to 5)!")
+                        continue
 
             elif options == "4":
                 print("Thanks you choosing this!")

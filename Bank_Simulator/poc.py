@@ -107,34 +107,36 @@
 #             break
 # menu()
 #=============================================================================
-def greet():
-    import random
-    global account_number
-    account_number = random.randint(10000,99999)
-    global security_pin
-    security_pin = input("Enter pin : ")
-    print(f"Account Number : {account_number}")
+# def greet():
+#     import random
+#     global account_number
+#     account_number = random.randint(10000,99999)
+#     global security_pin
+#     security_pin = input("Enter pin : ")
+#     print(f"Account Number : {account_number}")
 
 
-def login():
-    enter_account = int(input("Enter account number : "))
-    enter_pin = input("Enter pin number : ")
+# def login():
+#     enter_account = int(input("Enter account number : "))
+#     enter_pin = input("Enter pin number : ")
 
-    if enter_account == account_number and enter_pin == security_pin :
-        print("Logged in successful")
-    else : 
-        print("Invalid!")
+#     if enter_account == account_number and enter_pin == security_pin :
+#         print("Logged in successful")
+#     else : 
+#         print("Invalid!")
 
-def menu():
-    while True:
-        choose = input("Enter oprions : ")
-        if choose == "1":
-            greet()
-            continue
-        elif choose == "2":
-            login()
-            break
-        else: 
-            print("Seelect wrong!")
+# def menu():
+#     while True:
+#         choose = input("Enter oprions : ")
+#         if choose == "1":
+#             greet()
+#             continue
+#         elif choose == "2":
+#             login()
+#             break
+#         else: 
+#             print("Seelect wrong!")
 
-menu()
+# menu()
+
+print("-" * 75)

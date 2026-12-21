@@ -622,21 +622,161 @@
 # - Accept marks in 3 subjects.
 # - Calculate total and percentage.
 # - Display Pass if all subjects have at least 33 marks; otherwise Fail.
-def student():
-    student_name = input("Enter student name : ")
-    marks1 = float(input("Enter your marks in Maths : "))
-    marks2 = float(input("Enter your marks in Science : "))
-    marks3 = float(input("Enter your marks in English : "))
-    calculate_total = marks1 + marks2 + marks3
-    percentage = calculate_total / 3
-    def result():
-        if marks1 >= 33 and marks2 >= 33 and marks3 >= 33:
-            return "Pass"
-        else : 
-            return "Fail"
+# def student():
+#     student_name = input("Enter student name : ")
+#     marks1 = float(input("Enter your marks in Maths : "))
+#     marks2 = float(input("Enter your marks in Science : "))
+#     marks3 = float(input("Enter your marks in English : "))
+#     calculate_total = marks1 + marks2 + marks3
+#     percentage = calculate_total / 3
+#     def result():
+#         if marks1 >= 33 and marks2 >= 33 and marks3 >= 33:
+#             return "Pass"
+#         else : 
+#             return "Fail"
 
-    print("Student Name :",student_name)
-    print("Total Marks :",calculate_total)
-    print("Percentage :",percentage)
-    print("Result : ",rang )
-        
+#     print("Student Name :",student_name)
+#     print("Total Marks :",calculate_total)
+#     print("Percentage :",percentage)
+#     print("Result : ",rang )
+
+# counter = 0
+# pin = "1234"
+# while counter < 3:
+#     enter_pin = input("Enter your pin : ")
+#     if enter_pin == pin:
+#         print("Login Successful!")
+#         break
+#     else : 
+#         counter += 1
+#         print("Invalid pin,Try again!")
+#         print("Remaning attepmts : ", 3- counter)
+
+# 2. Number Counting
+# Write a program that:
+# - Takes a number from the user.
+# - Prints all numbers from 1 to that number.
+# - Prints the sum of all numbers.
+# total = 0
+# while True:
+#     number = int(input("Enter number : "))
+#     print(number)
+#     total += number
+#     print("Total : ", total)
+
+#     ask = input("Do you want add more (yes/no) : ")
+#     if ask == "yes":
+#         continue
+#     else :
+#         print("Thank you !")
+#         break
+
+#Ternary operator
+# num =2
+# x = "Weekend" if num > 5 else "workday"
+# print(x)
+# num = 7
+# x = "fri" if num == 5 else "sat" if num == 6 else "sun" if num == 7 else "weekday"
+# print(x)
+# num = 12
+# x = "Abhishek" if num > 10  else "Not name"
+# print(x)
+# x = 5
+# print(x > 0 and x < 10)
+# x = 10
+# print(x < 5 or x > 10)
+
+# x = 21
+# y = 4
+# print("Modulus : ",x % y)
+# print("Floor devision : ", x // y)
+# print(x ** y)
+
+
+# thislist = [10,20,30,40,50]
+# print(thislist)
+# print("Length : ",len(thislist))
+
+# mylist = ['apple', 'banana', 'cherry']
+# print(mylist[1])
+# print(mylist[-1])
+
+#range 
+# thislist = ["apple","banana","cherry","orange","kiwi","melon","mango"]
+# print(thislist[2:5])
+# print(thislist[:4])
+# print(thislist[2:])
+
+#update item or element 2nd
+#thislist = ["apple","banana","cherry","orange","kiwi","melon","mango"]
+# thislist[1] = "blackcurrant"
+# print(thislist)
+
+#using range 
+# thislist[1:3] = ["blackcurrant","watermelon"]
+# print(thislist)
+
+# thislist = ["apple", "banana", "cherry"]
+# thislist[1:3] = ["watermelon"]
+# print(thislist)
+
+
+#add item into list 
+# thislist = ["apple","orange","banana","cherry"]
+# print(len(thislist))
+# thislist.insert(2,"watermelon")
+# print(thislist)
+# print(len(thislist))
+
+#add itme into list 
+# thislist = ["apple","banan","cherry"]
+# thislist.append("orange")
+# print(thislist)
+
+# thislist = ["apple", "banana", "cherry"]
+# tropical = ["mango", "pineapple", "papaya"]
+# thislist.extend(tropical)
+# print(thislist)
+
+#remove by item or value 
+# thislist = ["apple", "banana", "cherry"]
+# thislist.remove("banana")
+# print(thislist)
+
+#using pop() delete last item
+# thislist = ["apple", "banana", "cherry"]
+# # thislist.pop()
+# # print(thislist)
+
+# #using by index 
+# thislist.pop(1)
+# print(thislist)
+
+#fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
+# newlist = []
+
+# for x in fruits:
+#   if "a" in x:
+#     newlist.append(x)
+
+# print(newlist)
+
+# newlist = [x for x in fruits if "a" in x]
+# print(newlist)
+
+# result = [x for x in range(10)]
+# print(result)
+
+# result = [x for x in range(10) if x > 5]
+# print(result)
+# fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
+# newlist = [x.upper() for x in fruits]
+# print(newlist)
+
+# thislist = ["orange", "mango", "kiwi", "pineapple", "banana"]
+# thislist.sort()
+# print(thislist)
+
+# thislist = [100, 50, 65, 82, 23]
+# thislist.sort()
+# print(thislist)
