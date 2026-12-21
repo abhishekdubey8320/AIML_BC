@@ -780,3 +780,29 @@
 # thislist = [100, 50, 65, 82, 23]
 # thislist.sort()
 # print(thislist)
+
+# Account Balance Checker
+# - Ask the user to enter their account number.
+# - Check whether the account exists.
+# - Display the account holder's name and current balance.
+# - If the account doesn't exist, display an appropriate error.
+# import random
+# account_details = {}
+# initial_balance = 5000
+# generate_account = random.randint(10000,99999)
+# enter_fullname = input("Enter your name : ")
+# print(f"Generated Account number : {generate_account}")
+# check_account = int(input("Enter your account number : "))
+# account_details[generate_account] = {
+#                                       "Full Name" : enter_fullname,
+#                                       "Balance "  : initial_balance
+# } 
+# while True:
+#     check_account = int(input("Enter your account number : "))
+#     if check_account == generate_account:
+#         print("Account Details :",account_details)
+#         print("Thank you for choosing!")
+#         break
+#     else : 
+#         print("Account does not exist,Try another account !")
+#         continue

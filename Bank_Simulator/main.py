@@ -70,10 +70,12 @@ def account_creation():
     
 def login(account_details):
     #pass
+    from datetime import datetime
     global current_balance
     global initial_balance
-    
     global statement
+    global transaction_history
+    transaction_history = []
     statement = {}
     while True:
         try :
@@ -111,6 +113,11 @@ def login(account_details):
             print("Operation chosen: Deposit ")
             enter_deposit_amount = float(input("Enter deposit amount : "))
             current_balance = initial_balance +  enter_deposit_amount
+            transaction_history.append({
+                "Date" : datetime.now(),
+                "Type" : "Deposit",
+                "Amount" : enter_deposit_amount
+})
             print("Deposit successfully!")
             print(f"Deposit Amount : {enter_deposit_amount}")
             print(f"Current Balance : {current_balance}")
@@ -120,6 +127,11 @@ def login(account_details):
             print("Operation chosen: Withdraw money")
             enter_withdraw_amount = float(input("Enter withdrawal amount : "))
             current_balance -= enter_withdraw_amount
+            transaction_history.append({
+                            "Date" : datetime.now(),
+                            "Type" : "Withdwar",
+                            "Amount" : enter_withdraw_amount
+            })
             print("Withdraw successfully!")
             print(f"Withdraw Amount : {enter_withdraw_amount}")
             print(f"Current Balance : {current_balance}")
@@ -132,6 +144,11 @@ def login(account_details):
                 transfer_amount = float(input("Enter transfer amount : "))
                 if transfer_amount <= current_balance:
                     current_balance -=transfer_amount
+                    transaction_history.append({
+                                    "Date" : datetime.now(),
+                                    "Type" : "Transfer",
+                                    "Amount" : transfer_amount
+                    })
                     print("Transfer successfully!")
                     print(f"Transfer Amount : {transfer_amount}")
                     print(f"Current Balance : {current_balance}")
@@ -150,13 +167,21 @@ def login(account_details):
         elif choose == "5":
              print("---------------------------------------------------------")
              print("Operation chosen: Account Statement")
-             statement["Initial Balance"] = initial_balance
-             statement["Deposit"] = enter_deposit_amount
-             statement["Withdraw"] = enter_withdraw_amount
-             statement["Current Balance"] =current_balance
-             statement["Transfer Money"] = transfer_amount
-             for key, value in statement.items():
-                 print(key,":   ",value)
+             print("Date          Time              Type       Amount")
+             print("-----------------------------------")
+             for transaction in transaction_history:
+                 print(
+                     transaction["Date"],
+                     transaction["Type"],
+                     transaction["Amount"])
+
+            #  statement["Initial Balance"] = initial_balance
+            #  statement["Deposit"] = enter_deposit_amount
+            #  statement["Withdraw"] = enter_withdraw_amount
+            #  statement["Current Balance"] =current_balance
+            #  statement["Transfer Money"] = transfer_amount
+            #  for key, value in statement.items():
+            #      print(key,":   ",value)
         elif choose == "6":
             print("---------------------------------------------------------")
             print("Operation chosen: Update User details")
