@@ -2154,22 +2154,73 @@ object_3.val += 1
 # obj1 = Sub()
 # print(obj1.var,obj1.var_left,obj1.var_right,obj1.fun())
 
-class One:
-    def do_it(self):
-        print("do_it from One")
+# class One:
+#     def do_it(self):
+#         print("do_it from One")
 
-    def doanything(self):
-        self.do_it()
+#     def doanything(self):
+#         self.do_it()
 
-class Two(One):
-    def do_it(self):
-        print("do_it from Two")
+# class Two(One):
+#     def do_it(self):
+#         print("do_it from Two")
 
-one = One()
-two = Two()
-one.doanything()
-two.doanything
+# one = One()
+# two = Two()
+# one.doanything()
+# two.doanything
 
+# import time
+# class Tracks:
+#     def change_direction(self,left,on):
+#         print("tracks : ",left,on)
 
+# class Wheels:
+#     def change_direction(slef,left,on):
+#         print("wheels: ",left,on)
 
+# class Vehicle:
+#     def __init__(self,controller):
+#         self.controller = controller
+#     def turn(self,left):
+#         self.controller.chage_direction(left,True)
+#         time.self(0.25)
+#         self.controller.change_direction(left,False)
 
+# wheeled = Vehicle(Wheels())
+# tracked = Vehicle(Tracks()) 
+# wheeled.turn(True)
+# tracked.turn(False)       
+
+# class Top:
+#     def m_top(self):
+#         print("top")
+# class Middle(Top):
+#     def m_middle(self):
+#         print("middle")
+
+# class Bottom(Top,Middle):
+#     def m_bottom(self):
+#         print("bottom")
+
+class Top:
+    def m_top(self):
+        print("top")
+
+class Middle_Left(Top):
+    def m_middle(self):
+        print("middle_left")
+
+class Middle_Right(Top):
+    def m_middle(self):
+        print("middle_right")
+
+class Bottom(Middle_Left,Middle_Right):
+    def m_bottom(self):
+        print("bottom")
+
+object = Bottom()
+object.m_bottom()
+object.m_middle()
+
+object.m_top()
