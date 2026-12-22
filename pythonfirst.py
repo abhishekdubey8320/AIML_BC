@@ -2203,24 +2203,132 @@ object_3.val += 1
 #     def m_bottom(self):
 #         print("bottom")
 
-class Top:
-    def m_top(self):
-        print("top")
+# class Top:
+#     def m_top(self):
+#         print("top")
 
-class Middle_Left(Top):
-    def m_middle(self):
-        print("middle_left")
+# class Middle_Left(Top):
+#     def m_middle(self):
+#         print("middle_left")
 
-class Middle_Right(Top):
-    def m_middle(self):
-        print("middle_right")
+# class Middle_Right(Top):
+#     def m_middle(self):
+#         print("middle_right")
 
-class Bottom(Middle_Left,Middle_Right):
-    def m_bottom(self):
-        print("bottom")
+# class Bottom(Middle_Left,Middle_Right):
+#     def m_bottom(self):
+#         print("bottom")
 
-object = Bottom()
-object.m_bottom()
-object.m_middle()
+# object = Bottom()
+# object.m_bottom()
+# object.m_middle()
 
-object.m_top()
+# object.m_top()
+
+# def reciprocol(n):
+#     try :
+#         n = 1/n
+#     except ZeroDivisionError:
+#         print("Divion failed")
+#         n = None
+#     else :
+#         print("Everything want fine")
+#     finally:
+#         print("It is time to say goodbye")
+#     return n
+
+# print(reciprocol(2))
+# print(reciprocol(0))
+
+# try:
+#     i = int("Hello")
+# except Exception as e:
+#     print(e)
+#     print(e.__str__())
+
+# def print_exception_tree(thisclass,nest = 0):
+#     if nest > 1:
+#         print("  |" * (nest - 1),end="")
+#     if nest > 0:
+#         print("  +----",end = "")
+#     print(thisclass.__name__)
+#     for subclass in thisclass.__subclass__():
+#         print_exception_tree(subclass,nest + 1)
+# # print_exception_tree(BaseException)
+
+# def print_args(args):
+#     lng = len(args)
+#     if len == 0:
+#         print("-")
+#     elif len == 1:
+#         print(args[0])
+#     else:
+#         print(str(args))
+
+# try:
+#     raise Exception
+# except Exception as e:
+#     print(e,e.__str__(),sep=' : ',end=' : ')
+#     print_args(e.args)
+# try:
+#     raise Exception("my exception")
+# except Exception as e:
+#     print(e,e.__str__(),sep=' : ',end=' : ')
+#     print_args(e.args)
+# try:
+#     raise Exception("my","exception")
+# except Exception as e:
+#     print(e,e.__str__(),sep=' : ',end=' : ')
+#     print_args(e.args)
+
+# class MyzeroDivisionError(ZeroDivisionError):
+#     pass
+
+# def do_the_division(mine):
+#     if mine:
+#         raise MyzeroDivisionError("some worse news")
+#     else:
+#         raise ZeroDivisionError("some bad news")
+
+# try:
+#     do_the_division(0)
+
+# except ZeroDivisionError:
+#     print('Division by zero')
+# except Exception:
+#     print('Parent Exception')
+
+# try:
+#     do_the_division(1)
+# except MyzeroDivisionError:
+#     print('My division by zero')
+# except ZeroDivisionError:
+#     print('Original division by zero')
+
+class PizzaError(Exception):
+    def __init__(self, pizza = 'unknown',message=''):
+        Exception.__init__(self,message)
+        self.pizza = pizza
+
+class TooMuchCheeseError(PizzaError):
+    def __init__(self, pizza='unknown',cheese='>100', message=''):
+        PizzaError.__init__(self,pizza,message)
+        self.cheese = cheese
+
+def make_pizza(pizza,cheese):
+    if pizza not in ['margherite', 'capricciose','calzone']:
+        raise PizzaError(pizza,"no such pizza on the menu")
+    if cheese > 100:
+        raise TooMuchCheeseError(pizza,cheese,"too much cheese")
+    print("pizza ready!")
+
+
+for (pz,ch) in [('calzone',0),('margherita',110),('mafia',20)]:
+    try:
+        make_pizza(pz,ch)
+    except TooMuchCheeseError as tmce:
+        print(tmce, ':',tmce.cheese)
+    except PizzaError as pe:
+        print(pe,':',pe.pizza)
+
+                 
