@@ -38,8 +38,6 @@ def account_creation():
         account_number = random.randint(100000,999999)
         
         return account_number
-
-    #accounts_list["account_store"]= generate_account_number()
     account  = generate_account_number()
     
     print("Your account is created now, Please note down your account number and remember you Security Pin.")
@@ -94,8 +92,6 @@ def login(account_details):
             print("Please enter you Account number and Security Pin to Login:")
             account_number_login = int(input("Enter your Account Number : "))
             pin = input("Enter your pin : ")
-            #if (account_number_login == str(account_details["Account Number"]) and pin == account_details["Security Pin"]):
-            # 
             if account_number_login in accounts_list and accounts_list[account_number_login]["pin"] == pin:
 
                 logged_account = account_number_login
@@ -130,15 +126,8 @@ def login(account_details):
             print("---------------------------------------------------------")
             print("Operation chosen: Deposit ")
             enter_deposit_amount = float(input("Enter deposit amount : "))
-            #current_balance = initial_balance +  enter_deposit_amount
+            
             current_balance += enter_deposit_amount
-
-            accounts_list[logged_account]["balance"] = current_balance
-#             transaction_history.append({
-#                 "Date" : current_datetime,
-#                 "Type" : "Deposit",
-#                 "Amount" : enter_deposit_amount
-# })
             accounts_list[logged_account]["history"].append({
                     "Date": datetime.now().strftime("%d-%m-%Y"),
                     "Time": datetime.now().strftime("%H:%M:%S"),
@@ -153,15 +142,9 @@ def login(account_details):
             print("---------------------------------------------------------")
             print("Operation chosen: Withdraw money")
             enter_withdraw_amount = float(input("Enter withdrawal amount : "))
-            #current_balance -= enter_withdraw_amount
             current_balance -= enter_withdraw_amount
 
             accounts_list[logged_account]["balance"] = current_balance
-            # transaction_history.append({
-            #                 "Date" : datetime.now(),
-            #                 "Type" : "Withdwar",
-            #                 "Amount" : enter_withdraw_amount
-            # })
             accounts_list[logged_account]["history"].append({
                 "Date": datetime.now().strftime("%d-%m-%Y"),
                 "Time": datetime.now().strftime("%H:%M:%S"),
@@ -175,28 +158,7 @@ def login(account_details):
         elif choose == "3":
             print("---------------------------------------------------------")
             print("Operation chosen: Transfer money")
-            # while True:
-            #     enter_transfer_account = input("Enter account number to transfer money : ")
-            #     #if enter_transfer_account == accounts_list["account_store"]:
-            #     transfer_amount = float(input("Enter transfer amount : "))
-            #     if transfer_amount <= current_balance:
-            #         current_balance -=transfer_amount
-            #         transaction_history.append({
-            #                         "Date" : datetime.now(),
-            #                         "Type" : "Transfer",
-            #                         "Amount" : transfer_amount
-            #         })
-            #         print("Transfer successfully!")
-            #         print(f"Transfer Amount : {transfer_amount}")
-            #         print(f"Current Balance : {current_balance}")
-            #         break
-
-            #     else : 
-            #         print("Insufficient balane!")
-            #         continue
-            #     # else : 
-            #     #     print("Account number does not exist")   
-            #     #     continue 
+            
             logged_account = account_number_login
             current_balance = accounts_list[logged_account]["balance"]
             global recevier_account
@@ -238,11 +200,6 @@ def login(account_details):
              print("Operation chosen: Account Statement")
              print("Date       Type       Amount")
              print("-----------------------------------")
-            #  for transaction in transaction_history:
-            #      print(
-            #          transaction["Date"],
-            #          transaction["Type"],
-            #          transaction["Amount"])
              history = accounts_list[logged_account]["history"]
              for transaction in history:
 
@@ -252,16 +209,7 @@ def login(account_details):
                         transaction["Amount"],
                         
                     )
-            
-             
-
-            #  statement["Initial Balance"] = initial_balance
-            #  statement["Deposit"] = enter_deposit_amount
-            #  statement["Withdraw"] = enter_withdraw_amount
-            #  statement["Current Balance"] =current_balance
-            #  statement["Transfer Money"] = transfer_amount
-            #  for key, value in statement.items():
-            #      print(key,":   ",value)
+       
         elif choose == "6":
             print("---------------------------------------------------------")
             print("Operation chosen: Update User details")
@@ -302,9 +250,6 @@ def login(account_details):
         else : 
             print("Invalid options selected,Try Again!")
             continue
-
-
-
 
 #Main Menu
 def welcome_menu():
@@ -386,8 +331,6 @@ def welcome_menu():
             print("Please enter numbers only!")
             continue
     
-    
-
 welcome_menu()
 
 

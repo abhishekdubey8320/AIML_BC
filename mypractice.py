@@ -1110,3 +1110,104 @@
 
 # for x in [0, 1, 2]:
 #   pass
+
+# class Student:
+#     def __init__(self,student_name,roll_number,age,course):
+#         self.student_name = student_name
+#         self.roll_number = roll_number
+#         self.age = age
+#         self.course = course
+
+#     def display_details(self):
+#         print("      Student Information        ")
+#         print("-" * 40)
+#         print("Student name : ", self.student_name)
+#         print("Roll number : ",self.roll_number)
+#         print("Age :",self.age)
+#         print("Course :",self.course)
+
+# s1 = Student("Abhishek ","12345",25,"Maths")
+# s1.display_details()
+
+# class Rectangle:
+#     def __init__(self,length,width):
+#         self.length = length
+#         self.width = width
+        
+
+#     def calculate_area(self):
+#         print("Rectangle Details")
+#         print("-" * 40)
+#         print(f"Length : {self.length}")
+#         print(f"Width : {self.width}")
+#         print(f"Area : {self.length} * {self.width}")
+
+#     def calculate_preimeter(self):
+#         print(f"Perimeter : {2 * (self.length * self.width)}")
+
+
+# c1 = Rectangle(10,20)
+# c1.calculate_area()
+# c1.calculate_preimeter()
+
+# class Employee:
+#     def __init__(self,employee_name,basic_salary):
+#         self.employee_name = employee_name
+#         self.basic_salary = basic_salary
+
+#     def total_salary(self):
+#         print(f"Employee Name : {self.employee_name}")
+#         print(f"Basic Salary : {self.basic_salary}")
+#         calculate_hra = (self.basic_salary * 20 ) / 100
+#         calculate_da = (self.basic_salary * 10 ) / 100
+#         total_salary = self.basic_salary + calculate_hra + calculate_da
+#         print(f"HRA : {calculate_hra}")
+#         print(f"DA : {calculate_da}")
+#         print(f"Total salary : {total_salary}")
+
+# e1 = Employee("Abhishek",50000)
+# e1.total_salary()
+
+# e2 = Employee("James", 30000)
+# e2.total_salary()
+
+# class Bankaccount:
+#     def __init__(self,account_name,account_number,balance):
+#         self.account_name = account_name
+#         self.account_number = account_number
+#         self.balance = balance
+        
+
+#     def account_details(self):
+#         print(f"Account Holder : {self.account_name}")
+#         print(f"Account number : {self.account_number}")
+#         print(f"Initial balance : {self.balance}")
+
+#     def deposit(self,deposit_amount):
+#         if deposit_amount > 0 :
+#             print(f"Deposit Amount : {deposit_amount}")
+#             print("Deposit Successful!")
+#             self.balance += deposit_amount
+#         else : 
+#             print("Invalid deposit amount!")
+
+#     def withdraw(self,withdraw_amount):
+#         if withdraw_amount > 0 and withdraw_amount <= self.balance:
+#             print(f"Withdraw Amount : {withdraw_amount}")
+#             print("withdraw  Successful!")
+#             self.balance -= withdraw_amount
+#         else : 
+#             print("Insufficinet balance!")
+
+#     def final_balance(self):
+#         print(f"Available Balance: {self.balance}")
+
+# a1 = Bankaccount("Abhishek",12345,5000)
+# a1.account_details()
+# a1.deposit(2000)
+# a1.withdraw(1000)
+# a1.final_balance()
+
+# x = range(2,20,3)
+# print(x)
+
