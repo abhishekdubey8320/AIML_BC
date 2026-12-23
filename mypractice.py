@@ -805,4 +805,308 @@
 #         break
 #     else : 
 #         print("Account does not exist,Try another account !")
-#         continue
+#   
+#      continue
+
+# user_input = input("Name : ")
+# if user_input:
+#     name = user_input
+# else:
+#     name = 'n/a'
+
+# print(name)
+# class Myclass:
+#     x = 5
+# p1 = Myclass()
+# print(p1.x)
+
+# class Students:
+#     name = input("Enter your name : ")
+#     age = input("Enter your age : ")
+#     marks = float(input("Enter your marks : "))
+
+# james = Students()
+
+# class Person:
+#     def __init__(self,name,age):
+#         self.name = name 
+#         self.age = age
+
+# p1 = Person("Abhishek",25)
+
+# print(p1.name)
+# print(p1.age)
+
+
+# class Person:
+#     pass
+
+# p1 = Person()
+
+# p1.name = "Abhishek"
+# p1.age = 25
+
+# print(p1.name)
+# print(p1.age)
+
+
+# class Student:
+#     def __init__(self,name,age=18):
+#         self.name = name
+#         self.age = age
+
+# p1 = Student("James")
+# p2 = Student("Abhishek",25)
+
+# print(p1.name,p1.age)
+
+# print(p2.name,p2.age)
+
+# class Dog:
+# 	def __init__(self,name,age):
+# 		self.name = name
+# 		self.age = age
+# 	def bark(self,name,age):
+# 		print(f"{name} says Woof!")
+
+# # Create an object
+# d1 = Dog("Buddy",3)
+
+
+
+
+# # Call the bark method
+# d1.bark("Buddy",23)
+
+# class Car:
+#     def __init__(self,company,model,year):
+#         self.company = company
+#         self.model = model
+#         self.year = year
+
+#     def car_info(self):
+#         print(f"{self.company} : {self.model} : {self.year}")
+
+# p1 = Car("Maruti","Eartiga",2016)
+
+# p1.car_info()
+
+# class Student:
+# 	def __init__(self,name,grade):
+# 		self.name = name
+# 		self.grade = grade
+	
+# s1 = Student("Anna","A")
+# print(s1.grade)
+# s1.grade="B"
+# print(s1.grade)
+
+
+# class Person:
+#     def __init__(self,name):
+#         self.name = name
+
+#     def greet(self):
+#         print("Hello, my name is " + self.name)
+
+# p1 = Person("James")
+# p1.greet()
+        
+        
+# class Calculator:
+#     def add(self,a,b):
+#         return a + b
+
+#     def multiply(self,a,b):
+#         return a * b
+
+#     def division(self,a,b):
+#         return a / b
+
+# c1 = Calculator()
+# print(c1.add(20,10))
+# print(c1.multiply(20,10))
+# print(c1.division(20,10))
+
+# class Person():
+#     def __init__(self,name,age):
+#         self.name = name
+#         self.age = age
+
+#     def greet(self):
+#         self.age += 1
+#         print("Age :", self.age)
+
+# p1 = Person("Abhishek",25)
+
+# p1.greet()
+        
+# class Person:
+#   def __init__(self, name, age):
+#     self.name = name
+#     self.age = age
+
+#   def celebrate_birthday(self):
+#     self.age += 1
+#     print(f"Happy birthday! You are now {self.age}")
+
+# p1 = Person("Linus", 25)
+# p1.celebrate_birthday()
+# p1.celebrate_birthday()
+
+# class  Person:
+#     def __init__(self,name,age):
+#         self.name = name
+#         self.age = age
+
+#     def __str__(self):
+#         return f"{self.name}   ({self.age})"
+
+# p1 = Person("Henry",25)
+
+# print(p1)
+        
+# class Playlist:
+#     def __init__(self,name):
+#         self.name = name
+#         self.song = []
+
+#     def add_song(self,song):
+#         self.song.append(song)
+#         print(f"Added : {song}")
+
+#     def remove_song(self,song):
+#         if song in self.song:
+#             self.song.remove(song)
+#             print(f"Removed : {song}")
+
+#     def show_song(self,song):
+#         print(f"Playlist  {self.name}")
+#         for song in self.song:
+#             print(f"- {song}")
+
+# my_playlist = Playlist("Favorites")
+# my_playlist.add_song("Bohemian Rhapsody")
+# my_playlist.add_song("Stairway to Heaven")
+# my_playlist.show_songs()
+
+# class Rectangle:
+# 	def __init__(self,width,height):
+# 		self.width = width
+# 		self.height = height
+# 	def area(self):
+# 		return self.width * self.height
+# r1 =Rectangle(5,3)
+# print(r1.area())
+
+# class Person:
+#   def __init__(self, name):
+#     self.name = name
+
+#   def __str__(self):
+#     return f"Person: {self.name}"
+
+# p1 = Person("Emil")
+# print(p1)
+
+# i = 1
+# while i < 6 :
+#     print(i)
+#     i += 1
+
+# i = 1
+# while i < 6 :
+#     print(i)
+#     if i == 3:
+#         break
+#     i += 1
+
+
+# i = 1
+# while i < 6 :
+#     if i == 3:
+#         break
+#     i += 1
+#     print(i)
+    
+# i = 1
+# while i < 6 :
+#     print(i)
+
+#     if i == 3:
+#         break
+#     i += 1
+
+# i = 0
+# while i < 6:
+#   i += 1
+#   if i == 3:
+#     continue
+#   print(i)
+
+# i = 1
+# while i < 6:
+#     print(i)
+#     i += 1
+# else :
+#print("i is no longer less than 6")
+
+# i = 0
+# while i < 6 :
+# 	i += 1
+# 	if i == 3 :
+# 		continue
+# 	print(i)
+	
+#for loop practice 
+# fruits = ["apple", "banana", "cherry"]
+# for x in fruits:
+#     print(x)
+
+# for x in "banana":
+#     print(x)
+
+# fruits = ["apple", "banana", "cherry","mango","orange","papaya"]
+
+# # for x in fruits:
+# #     if x == "mango":
+# #         continue
+# #     print(x)
+
+# for x in fruits:
+#     if x == "mango":
+#         break
+#     print(x)
+
+# for x in range(6):
+#     print(x)
+
+# for x in range(10,15):
+#     print(x)
+
+# for x in range(2,6):
+#     print(x)
+
+# for x in range(2,15,3):
+#     print(x)
+
+# for x in range(6):
+#     print(x)
+# else :
+#     print("Finally finished!")
+
+# for x in range(6):
+#   if x == 3: 
+#     break
+#   print(x)
+# else:
+#   print("Finally finished!")
+
+# adj = ["red", "big", "tasty",]
+# fruits = ["apple", "banana", "cherry","dark"]
+# for x in adj:
+#   for y in fruits:
+#     print(x, y)
+
+# for x in [0, 1, 2]:
+#   pass
