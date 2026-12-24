@@ -1211,3 +1211,320 @@
 # x = range(2,20,3)
 # print(x)
 
+# class Student:
+#     def __init__(self,name,roll_number,marks):
+#         self.name = name
+#         self.roll_number = roll_number
+#         self.marks = marks
+
+#     def display_details(self):
+#         print(f"Student Name : {self.name}")
+#         print(f"Roll Number : {self.roll_number}")
+#         print(f"Marks : {self.marks}")
+
+#     def calculate_grade(self):
+#         if self.marks >= 90:
+#             print("Grade : A")
+#         elif self.marks >= 89:
+#             print("Grade : B")
+#         elif self.marks >= 75:
+#             print("Grade : C")
+#         else :
+#             print("Grade : D")
+
+# student1 = Student("Abhishek","1234",85)
+# student1.display_details()
+# student1.calculate_grade()
+
+
+# class BankAccount:
+#     def __init__(self,name,account_number,balance):
+#         self.name = name
+#         self.account_number = account_number
+#         self.balance = balance
+
+#     def account_details(self):
+#         print("Account Holder : ",self.name)
+#         print("Account Number : ",self.account_number)
+#         print("Initial Balance : ",self.balance)
+#     def deposit(self,amount):
+#         self.balance += amount
+#         print("\nDeposited : ",amount)
+#     def withdraw(self,amount):
+#         if amount < self.balance:
+#             self.balance -= amount
+#             print("Withdrawn : ",amount)
+#         else : 
+#             print("Insufficient balance!")
+#     def available_balance(self):
+#         print("\nAvailable Balance :",self.balance)
+
+# a1 = BankAccount("Abhishek","12344",5000)
+# a1.account_details()
+# a1.deposit(3000)
+# a1.withdraw(2000)
+# a1.available_balance()
+
+# class ATM:
+#     def __init__(self,pin,balance):
+#         self.pin = pin
+#         self.balance = balance
+        
+
+#     def main_menu(self):
+#         self.transaction = []
+#         print("Welcome to ATM")
+#         attempts = 0
+#         while attempts < 3:
+#             enter_pin = input("Enter pin : ")
+#             if enter_pin == self.pin:
+#                 print("Login Successully!")
+#                 print("1. Check Balance")
+#                 print("2. Deposit")
+#                 print("3. Withdraw")
+#                 print("4. Transaction History")
+#                 print("5. Exit")
+#                 break
+                
+#             else : 
+#                 print("Invalid pin!")
+#                 attempts += 1
+#                 print("Remaiming attempts : ", 3 - attempts)
+                
+
+
+#         while True:
+#             choose = input("Enter your choice : ")
+#             if choose == "1":
+#                 print("Current : ",self.balance)
+#             elif choose == "2":
+#                 amount = float(input("Enter amount: "))
+#                 self.balance += amount
+#                 print("Deposited : ", amount)
+#                 self.transaction.append(("Deposited ",amount))
+#             elif choose == "3":
+#                 amount = float(input("Enter amount: "))
+#                 self.balance -= amount
+#                 print("Withdrawn : ", amount)
+#                 self.transaction.append(("Withdrawn ",amount))
+#             elif choose == "4":
+#                 self.transaction.append(("Available balance", self.balance))
+#                 print(self.transaction)
+#             else :
+#                 choose == "5"
+#                 break
+#     def final_balance(self):
+#         print("Available balance : ",self.balance)
+
+# a1 = ATM("123",5000)
+# a1.main_menu()
+# a1.final_balance
+
+# class Student:
+#     def __init__(self,name,marks):
+#         self.name = name
+#         self.marks = marks
+
+#     def final_result(self):
+#         if self.marks >= 40 :
+#             print(self.name,":",self.marks)
+#             print("Pass")
+#         else :
+#             print(self.name,":",self.marks)
+#             print("Fail")
+
+# s1 = Student("Asha",78)
+# s2 = Student("Ravi",32)
+
+# s1.final_result()
+# s2.final_result()
+
+# class Student:
+#     def __init__(self,name,marks):
+#         self.name = name
+#         self.marks = marks
+
+#     def result(self):
+#         status = "Pass" if self.marks >= 40 else "Fail"
+#         print(f"{self.name}: {self.marks} - {status}")
+
+
+# s1 = Student("Abhishek", 85)
+# s2 = Student("Abhay", 35)
+# s1.result()
+# s2.result()
+
+
+# class Bank:
+#     def __init__(self,balance):
+#         self.balance = balance
+
+#     def deposit(self,amount):
+#         self.balance += amount
+#         print("Deposited :",amount)
+#         print("Current balance :",self.balance)
+
+#     def withdraw(self,amount):
+#             if amount > self.balance:
+#                  print("Insufficient balance!")
+#             else :
+#                 self.balance -= amount
+#                 print("Withdrawn :",amount)
+#                 print("Current balance :",self.balance)
+
+
+# a1 = Bank(1000)
+# a1.deposit(500)
+# a1.withdraw(300)
+    
+    
+# class Shopping_cart:
+#     def __init__(self):
+#         self.items = []
+
+#     def add(self,name,price):
+#         self.items.append((name,price))
+
+#     def bill(self):
+#         for name,price in self.items:
+#             print(f"{name} : {price}")
+#         #print("Total:",sum(price))
+
+# a = Shopping_cart()
+# a.add("pen",10)
+# a.add("Milk",60)
+# a.bill()
+        
+# n = 7 
+# result = "Even" if n % 2 == 0 else "Odd"
+# print(result)
+
+#Buy 3 items at 40 each. Give 10% off if the total is above 100.
+# first = 40
+# second = 40 
+# third = 40 
+
+# total = first + second + third
+# if total > 100:
+#     discount = (total * 10 ) /100
+#     final_total = total -discount
+#     print("Final Total : ",final_total)
+# else : 
+#     final_total = total
+#     print("Final Total : ",final_total)
+
+    # n = 5
+    # for x in range(11):
+    #     print(n,"*", x ,"=", (n * x))
+# total = 0
+# for x in range(11):
+#     total += x
+# print(total)
+
+#Count the vowels in "programming".
+# count = 0
+# for x in "programming":
+#     if x == "a":
+#         count += 1
+#     elif x == "i":
+#         count += 1
+#     elif x == "o":
+#         count += 1
+#     elif x == "u":
+#         count += 1
+# print(count)
+
+
+# reverse = 0
+# for x in "python":
+
+# def greeting():
+#     return "Hello, warm welcome you!"
+
+# message = greeting()
+# print(message)
+
+# def my_function(name):
+#     print("Hello",name)
+
+# my_function("Abhishek")
+
+
+# def my_function(name = "friend"):
+#   print("Hello", name)
+
+# my_function()
+
+# def my_function(animal, name):
+#   print("I have a", animal)
+#   print("My", animal + "'s name is", name)
+
+# my_function(name = "Abhishek", animal="James")
+
+# def add(x,y):
+#     return x + y
+
+# result = add(10,20)
+# print(result)
+# print(add(40,50))
+
+# def my_function():
+#   return ["apple", "banana", "cherry"]
+
+
+# result = my_function()
+
+# print(result[1])
+
+# def my_function(*kids):
+#   print("The youngest child is " + kids[1])
+
+# my_function("Emil", "Tobias", "Linus")
+
+# def my_function(*name):
+#     print("Name of student " + name[3])
+
+# my_function("Amit","Abhishek","James","Mukesh","sunil")
+
+# def my_function(*args):
+#   print("Type:", type(args))
+#   print("First argument:", args[0])
+#   print("Second argument:", args[1])
+#   print("All arguments:", args)
+
+# my_function("Emil", "Tobias", "Linus")
+
+# def my_function(greeting,*names):
+#     for name in names:
+#         print(greeting,name)
+
+# my_function("Hello", "Emil", "Tobias", "Linus")
+
+# def my_function(**kid):
+#   print("His last name is " + kid["lname"])
+
+# my_function(fname = "Tobias", lname = "Refsnes")
+# === BMI Calculator · annotated for the pyBegin playground ===
+# A beginner-friendly walkthrough — original project by @sudipg4112001.
+
+# Get the user's height and weight
+# height = float(input("Your height in metres (e.g. 1.75): "))
+# weight = float(input("Your weight in kilograms (e.g. 70): "))
+
+# # Calculate BMI using the standard formula
+# bmi = weight / (height ** 2)
+
+# # Assign a category based on the BMI value
+# if bmi < 18.5:
+#     category = "Underweight"
+# elif bmi < 25:
+#     category = "Normal weight"
+# elif bmi < 30:
+#     category = "Overweight"
+# else:
+#     category = "Obese"
+
+# # Display the result and category
+# print()
+# print(f"Your BMI is {bmi:.1f}")
+# print(f"Category: {category}")
