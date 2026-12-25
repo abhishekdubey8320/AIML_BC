@@ -139,4 +139,47 @@
 
 # menu()
 
-print("-" * 75)
+# print("-" * 75)
+
+# class Parent:
+#     def __init__(self,firstname,lastname):
+#         self.firstname = firstname
+#         self.lastname = lastname
+
+#     def main(self):
+#             print("First name : ",self.firstname)
+#             print("Last name : ",self.lastname)
+
+#     def display(self):
+#          print("Hello")
+
+
+# class Child(Parent):
+#     def __init__(self, firstname, lastname):
+#         super().__init__(firstname, lastname)
+
+# c = Child("Abhishek","Dubey")
+# c.main()
+# c.display()
+# class Parent:
+#     def __init__(self,fname,lname):
+#         self.fname = fname
+#         self.lname = lname
+
+#     def display(self):
+#       print("hello")
+
+
+# class Child(Parent):
+#     def __init__(self,fname,lname):
+#         super().__init__(fname,lname)
+
+
+#     def greet():
+#         print("Hello,child class !")
+
+
+# c = Child("Abhishek","Dubey")
+# c.display()
+# print(c.fname)
+
