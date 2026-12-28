@@ -1,5 +1,7 @@
 class Bank_details:
     import random
+    global account_details
+    account_details = {}
     def __init__(self):
         pass
     def menu(self):
@@ -26,6 +28,7 @@ class Bank_details:
                 print(f"Account Number : ",account_number)
             elif chosse == "2":
                 print("Operation chosen: Login")
+                self.login()
                 pass
             elif chosse == "3":
                 print("Operation chosen: Help & Feedback")
@@ -37,7 +40,12 @@ class Bank_details:
 
 class Operations(Bank_details):
     def __init__(self):
-        super.__init__(self)
+        super().__init__()
 
     def login(self):
-        pass
+        print("Please enter you Account number and Security Pin to Login:")
+        enter_account_number = input("Account Number : ")
+        enter_security_pin = input("Security Pin : ")
+
+a1 = Operations()
+a1.menu()

@@ -183,3 +183,15 @@
 # c.display()
 # print(c.fname)
 
+class Parent:
+    def car(self):
+        print("Parent has a car")
+
+
+class Child(Parent):
+    def bike(self):
+        print("child has a bike")
+
+c = Child()
+c.car()
+
