@@ -1528,3 +1528,224 @@
 # print()
 # print(f"Your BMI is {bmi:.1f}")
 # print(f"Category: {category}")
+
+# class Student:
+#     def __init__(self,name,rollnumber,marks):
+#         self.name = name
+#         self.rollnumber = rollnumber
+#         self.marks = marks
+
+#     def student_detail(self):
+#         print("Student name : ",self.name)
+#         print("Student roll number : ",self.rollnumber)
+#         print("Student marks : ",self.marks)
+
+#     def result(self):
+#         if self.marks >= 40 :
+#             print("Result : Pass")
+#         else :
+#             print("Result : Fail")
+
+# s1 = Student("Abhishek","12345",85)
+# s2 = Student("James","54321",35)
+
+# s1.student_detail()
+# s1.result()
+# print("-" * 45) 
+# s2.student_detail()
+# s2.result()
+
+# class ElectricityBill:
+#     def __init__(self,customer_name,unit_consume):
+#         self.customer_name = customer_name
+#         self.unit_consume = unit_consume
+
+#     def display_bill(self):
+#         print("Customer name : ",self.customer_name)
+#         if self.unit_consume <= 100 :
+#             print(f"Consumed Units : {self.unit_consume}")
+#             print(f"Bill : {self.unit_consume * 3}")    
+#         elif self.unit_consume <= 200 :
+#             print(f"Consumed Units : {self.unit_consume}")
+#             print(f"Bill : {self.unit_consume * 5}")
+#         elif self.unit_consume > 200 :
+#             print(f"Consumed Units : {self.unit_consume}")
+#             print(f"Bill : {self.unit_consume * 8}")  
+
+# e1 = ElectricityBill("James", 100)
+# e1.display_bill()
+# e2 = ElectricityBill("Henry",200)
+# e2.display_bill()
+# e3 = ElectricityBill("Amit",300)
+# e3.display_bill()
+    
+# class BankAccount:
+#     def __init__(self,account_name,account_number,balance):
+#         self.account_name = account_name
+#         self.account_number = account_number
+#         self.balance = balance
+
+#     def deposit(self):
+#         deposit_money = float(input("Enter deposit money : "))
+#         self.balance += deposit_money
+#         print("Deposited money : ",deposit_money)
+#         print("Current Balance : ", self.balance)
+
+#     def withdraw(self):
+#         withdraw_money = float(input("Enter withdraw money : "))
+#         self.balance -= withdraw_money
+#         print("Withdraw money : ", withdraw_money)
+#         print("Current Balance : ", self.balance)
+
+#     def check_balance(self):
+#         print("Available balance : ",self.balance)
+
+
+# a1 = BankAccount("james","1234",5000)
+# a1.deposit()
+# a1.withdraw()
+# a1.check_balance()
+
+# class ATM:
+#     transaction = []
+#     def __init__(self,atm_pin,balance):
+#         self.atm_pin = atm_pin
+#         self.balance = balance
+#         self.transaction = []
+
+#     def verify_pin(self):
+#         attempts = 0
+#         while attempts < 3:
+#             enter_pin = input("Enter pin : ")
+#             if enter_pin != self.atm_pin:
+#                 print("Invalid pin,please enter valid,Try again!")
+#                 attempts += 1
+#                 print(f"Remaining attempts : {3 - attempts}")
+#             elif enter_pin == self.atm_pin:
+#                 print("Login successfully!")
+#                 return True
+#         print("ATM is Locked!")
+#         return False
+
+#     def deposit(self):
+#         deposit_amount = float(input("Enter deposit amount : "))
+#         self.balance += deposit_amount
+#         print("Deposited amount : ",deposit_amount)
+#         print("Current balance : ", self.balance)
+#         self.transaction.append(f"Deposited : {deposit_amount}")
+
+#     def withdraw(self):
+#         withdraw_amount = float(input("Enter withdraw amount : "))
+#         self.balance -= withdraw_amount
+#         print("Withdrawn amount : ",withdraw_amount)
+#         print("Currente balance : ",self.balance)
+#         self.transaction.append(f"Withdrawn : {withdraw_amount}")
+
+#     def check_balance(self):
+#         print(f"Available balance : {self.balance}")
+#         self.transaction.append(f"Available balance : {self.balance}")
+#         print(self.transaction)
+
+# a1 = ATM("1234",5000)
+# a1.verify_pin()
+# a1.deposit()
+# a1.withdraw()
+# a1.check_balance()
+
+# class ShoppingCart:
+
+#     def __init__(self):
+#         self.cart = {}
+
+#     def add_products(self,product_name,product_price):
+#         self.cart[product_name] = product_price
+#         print(f"{product_name} has added!")
+#         print(self.cart)
+
+#     def remove_product(self,remove_item):
+#         if remove_item in self.cart:
+#             self.cart.pop(remove_item)
+#             print(f"{remove_item} has removed!")
+
+#     def display(self):
+#         print(self.cart)
+
+#     def discount(self):
+#         sum = 0
+        
+
+
+# p = ShoppingCart()   
+# p.add_products("Laptop",40000)
+# p.add_products("Mobile",20000)
+
+
+#Practice stack 
+# Operation	Meaning
+# push()	Add an element
+# pop()	Remove the top element
+# peek()	See the top element
+# is_empty()	Check whether stack is empty
+
+# stack = []
+
+# stack.append(10)
+# stack.append(20)
+# stack.append(30)
+
+# print(stack)
+
+# stack.pop()
+# print(stack)
+
+#Empyt stack
+# stack = []
+
+# #add element
+# stack.append(10)
+# stack.append(20)
+# stack.append(30)
+# stack.append(40)
+
+# print(stack)
+
+# #print top element
+# stack.pop()
+# print(stack)
+
+# class Stack:
+#     def __init__(self):
+#         self.items = []
+
+#     def push(self,value):
+#         self.items.append(value)
+
+#     def pop(self):
+#         if len(self.items) == 0:
+#             print("Stach is empty")
+#         else:
+#             return self.items.pop()
+
+#     def display(self):
+#         print("Stack : ",self.items)
+
+# s = Stack()
+
+# s.push(10)
+# s.push(20)
+# s.push(30)
+# s.push(40)
+
+# s.pop()
+
+# s.display()
+
+
+
+        
+        
+
+    
+
+
+    
