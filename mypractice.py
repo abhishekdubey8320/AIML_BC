@@ -1740,9 +1740,68 @@
 
 # s.display()
 
+# stack = []
+
+# def push(val):
+#     stack.append(val)
+
+# push(10)
+# push(20)
+# push(30)
+
+# result = push(val=10)
+# print(result)
+
+# stack = []
+# def push(val):
+#     stack.append(val)
+
+# def pop():
+#     val = stack[-1]
+#     del stack[-1]
+#     return val
+
+# push(3)
+# push(2)
+# push(1)
+# print(pop())
+# print(pop())
+# # print(pop())
+
+# class Stack:
+#     def init(self):
+#         print("hi")
+
+# stack_object = Stack()
 
 
-        
+# class Stack:
+#     def __init__(self):
+#         self.__stack_list = []
+
+# obj = Stack()
+
+# print(len(obj.__stack_list))
+
+
+# marks = [20,30,40]
+
+class Student:
+    def __init__(self,name,marks):
+        self.name = name
+        self.marks = marks
+
+    def average(self):
+        return sum(self.marks) / len(self.marks)
+
+
+def main_function(name,marks):
+    s = Student(name,marks)
+    print(s.name)
+    print(s.average())
+
+
+main_function(name ="Abhishek",marks= [90,80,70,30])
         
 
     
