@@ -1786,25 +1786,124 @@
 
 # marks = [20,30,40]
 
-class Student:
-    def __init__(self,name,marks):
-        self.name = name
-        self.marks = marks
+# class Student:
+#     def __init__(self,name,marks):
+#         self.name = name
+#         self.marks = marks
 
-    def average(self):
-        return sum(self.marks) / len(self.marks)
-
-
-def main_function(name,marks):
-    s = Student(name,marks)
-    print(s.name)
-    print(s.average())
+#     def average(self):
+#         return sum(self.marks) / len(self.marks)
 
 
-main_function(name ="Abhishek",marks= [90,80,70,30])
+# def main_function(name,marks):
+#     s = Student(name,marks)
+#     print(s.name)
+#     print(s.average())
+
+
+# main_function(name ="Abhishek",marks= [90,80,70,30])
+
+# class Student:
+#     def __init__(self,name,m1,m2,m3):
+#         self.name = name
+#         self.m1 = m1
+#         self.m2 = m2
+#         self.m3 = m3
+
+#     def total_marks(self):
+#         self.total = self.m1 + self.m2 + self.m3
+
+#     def average(self):
+#         self.avg = (self.m1 + self.m2 + self.m3) / 3
+
+#     def details(self):
+#         print("Student name : ", self.name)
+#         print("Marks : ",self.m1,self.m2,self.m3)
+#         print("Total : ", self.total)
+#         print("Average : ",self.avg)
         
 
     
-
+# s = Student("Rahul",80,75,90)
+# s.total_marks()
+# s.average()
+# s.details()
 
     
+# class BankAccount:
+#     def __init__(self,name,balance):
+#         self.name = name 
+#         self.balance = balance
+
+#     def deposit(self,amount):
+#         self.balance += amount
+#         print("Deposited amount : ", amount)
+#         print("Current balance : ",self.balance)
+
+#     def withdraw(self,amount):
+#         while True:
+#             if amount > self.balance:
+#                 print("Insufficient balance")
+#                 break
+#             else :
+#                 self.balance -= amount
+#                 print("Withdrawn amount : ",amount)
+#                 print("Current balance : ",self.balance)
+#                 break
+
+#     def check_balance(self):
+#         print("Available balance : ", self.balance)
+
+# account = BankAccount("James",1000)
+# print("Account holder : ",account.name)
+# account.deposit(500)
+# account.withdraw(2000)
+# account.withdraw(300)
+# account.check_balance()
+
+class ShoppingCart:
+    def __init__(self):
+        self.cart = {}
+
+    def add_products(self,product_name,price):
+        self.cart[product_name] = price
+
+    def remove_product(self,remove_product):
+        del self.cart[remove_product]
+
+    def calculate_total(self):
+        total = 0
+        for value in self.cart.values():
+            total += value
+        return  total
+        
+    def calculate_discount(self):
+        total = self.calculate_total()
+        if total > 5000:
+            discount = (total * 10) / 100
+            return discount
+        else : 
+            return 0
+
+
+    def display(self):
+        print("Shopping Cart")
+        print("-" * 30)
+        for key,value in self.cart.items():
+            print(key," " * 10,value)
+        print("-" * 30)
+        print("Total : ",self.calculate_total())
+        print("Discount : ",self.calculate_discount())
+        print("Final Amount : ", self.calculate_total() - self.calculate_discount())
+
+        
+
+
+c = ShoppingCart()
+c.add_products("Tablet", 20000)
+c.add_products("Laptop",40000)
+c.add_products("Mobile",30000)
+c.add_products("Tv", 20000)
+
+c.remove_product("Mobile")
+c.display()
