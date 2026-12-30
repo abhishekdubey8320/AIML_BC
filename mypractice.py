@@ -1931,3 +1931,20 @@
 # e = ElectricityBill("Henry", 300)
 # e.display()
 
+# fruits = ["apple","banana","cherry"]
+# print(fruits)
+
+# thislist = ["apple", "banana", "cherry", "apple", "cherry"]
+# print(thislist)
+# print(f"Length : ",len(thislist))
+
+fruits = ["apple","banana","cherry","orange","mango","kiwi","melon"]
+#print(fruits[2:5])
+# print(fruits[:4])
+# print(fruits[2:])
+# print(fruits[-4:-1])
+
+# if "cherr" in fruits:
+#     print("Yes")
+# else :
+#     print("no")
