@@ -2331,4 +2331,74 @@ object_3.val += 1
 #     except PizzaError as pe:
 #         print(pe,':',pe.pizza)
 
-                 
+
+# अभिषेक = "Abhishek"
+
+# print(अभिषेक)
+
+# أبهيشيك = "hello"
+# print(أبهيشيك)
+
+# alpha = "abdefg"
+# print(alpha[1:3])
+# print(alpha[3:])
+# print(alpha[:3])
+# print(alpha[3:-2])
+# print(alpha[-3:4])
+# print(alpha[::2])
+# print(alpha[1::2])
+
+# alphabet = "abcdefghijklmnopqrstuvwXyz"
+# print("f" in alphabet)
+# print("F" in alphabet)
+# print("1" in alphabet)
+# print("ghi" in alphabet)
+# print("Xyz" in alphabet)
+# print("-" * 20)
+# print("f" not in alphabet)
+# print("F" not in alphabet)
+# print("1" not in alphabet)
+# print("ghi" not in alphabet)
+# print("Xyz" not in alphabet)
+
+#alphabet = "abcdefghijklmnopqrstuvwXyz"
+# print(alphabet)
+# del alphabet[0]
+# print(alphabet)
+# alphabet.append("A")
+# print(alphabet)
+# alphabet.insert(0,"B")
+# print(alphabet)
+
+# alphabet = "A" + alphabet
+# print(alphabet)
+# alphabet = alphabet + "Z"
+# print(alphabet)
+
+# print(min("aAbByYzZ"))
+
+# t = 'The knights who Say "Ni!"'
+# print('[' + min(t) + ']')
+
+# t = [0,1,2]
+# print(min(t))
+
+# print(max("aAbByYzZ"))
+
+# t = 'The Knights who Say "Ni!"'
+# print('[' + max(t) + ']')
+
+# t = [0,1,2]
+# print(max(t))
+
+# print("aAbByYzZaA".index("b"))
+# print("aAbByYzZaA".index("z"))
+# print("aAbByYzZaA".index("A"))
+
+# str_var = "abcdef"
+# print(str_var)
+# list_var = list(str_var)
+# print(list_var)
+
+# print("abcadef".count("a"))
+# print("abcadef".count("f"))

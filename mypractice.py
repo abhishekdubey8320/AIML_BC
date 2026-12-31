@@ -1938,7 +1938,7 @@
 # print(thislist)
 # print(f"Length : ",len(thislist))
 
-fruits = ["apple","banana","cherry","orange","mango","kiwi","melon"]
+#fruits = ["apple","banana","cherry","orange","mango","kiwi","melon"]
 #print(fruits[2:5])
 # print(fruits[:4])
 # print(fruits[2:])
@@ -1948,3 +1948,88 @@ fruits = ["apple","banana","cherry","orange","mango","kiwi","melon"]
 #     print("Yes")
 # else :
 #     print("no")
+
+# thislist = ["apple", "banana", "cherry"]
+# thislist[1] = "orange"
+# print(thislist)
+
+# thislist = ["apple", "banana", "cherry"]
+# thislist[1:3] = ["watermelon"]
+# print(thislist)
+
+# thislist = ["apple", "banana", "cherry"]
+# thislist[1:2] = ["blackcurrant", "watermelon"]
+# print(thislist)
+
+#insert 
+# thislist = ["apple", "banana", "cherry"]
+# thislist.insert(2, "watermelon")
+# print(thislist)
+
+# mylist = ["apple","banan","cherry"]
+# #mylist[0] = "kiwi"
+# print(mylist)
+# mylist.insert(1,"melon")
+# print(mylist)
+
+# thislist = ["apple", "banana", "cherry"]
+# thislist.append("mango")
+# print(thislist)
+
+# thislist = ["apple", "banana", "cherry"]
+# tropical = ["mango", "pineapple", "papaya"]
+# thislist.extend(tropical)
+# print(thislist)
+# thislist = ["apple", "banana", "cherry"]
+# thistuple = ("kiwi", "orange")
+# thislist.extend(thistuple)
+# print(thislist)
+
+# fruits = ["apple","orange","mango","cherry","melon","banana","kiwi"]
+# print(len(fruits))
+# fruits.remove("mango")
+# print(len(fruits))
+# print(fruits)
+#fruits = ["apple","orange","mango","cherry","melon","banana","kiwi"]
+# fruits.pop(1)
+# print(fruits)
+# del fruits[2]
+# print(fruits)
+
+# thislist = ["apple", "banana", "cherry"]
+# result = [x for x in thislist]
+# print(result)
+
+# fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
+# # newlist = [x for x in fruits if "a" in x]
+# # print(newlist)
+# newlist = [x for x in fruits if x != "apple"]
+# print(newlist)
+
+# n = [x for x in range(10)]
+# print(n)
+
+# n = [x for x in range(10)  if x > 5 ]
+# print(n)
+# fruits = ["apple","mango","cherry"]
+# n = [x.upper() for x in fruits]
+# print(n)
+
+# mylist = [10,30,40,90,50,20,60]
+# # mylist.sort()
+# # print(mylist)
+# mylist.sort(reverse=True)
+# print(mylist)
+
+# class Person:
+#     def __init__(self,name,salary):
+#         self.name = name
+#         self.salary = salary
+
+#     def display(self,baisc_salary):
+#         print("Basic salary :",baisc_salary)
+
+# p = Person("Amit",70000)
+# print(p.name)
+# p.display(20000)
+# print(p.display(30000))
