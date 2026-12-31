@@ -2033,3 +2033,85 @@
 # print(p.name)
 # p.display(20000)
 # print(p.display(30000))
+
+# class Person:
+#     def __init__(self,fname,lname):
+#         self.fname = fname
+#         self.lname = lname
+
+#     def display(self):
+#         print(self.fname)
+#         print(self.lname)
+
+
+# class Student(Person):
+#     def __init__(self, fname, lname):
+#         super().__init__(fname, lname)
+
+# s = Student("Aabhi","james")
+# s.display()
+        
+# class Animal:
+#     def __init__(self,name):
+#         self.name = name 
+
+#     def speak(self):
+#         print(self.name)
+
+
+# class Dog(Animal):
+#     pass
+
+# d1 = Dog("Rex")
+# d1.speak()
+
+# class Car:
+#   def __init__(self, brand, model):
+#     self.brand = brand
+#     self.model = model
+
+#   def move(self):
+#     print("Drive!")
+
+# class Boat:
+#   def __init__(self, brand, model):
+#     self.brand = brand
+#     self.model = model
+
+#   def move(self):
+#     print("Sail!")
+
+# class Plane:
+#   def __init__(self, brand, model):
+#     self.brand = brand
+#     self.model = model
+
+#   def move(self):
+#     print("Fly!")
+
+# car1 = Car("Ford", "Mustang")       #Create a Car object
+# boat1 = Boat("Ibiza", "Touring 20") #Create a Boat object
+# plane1 = Plane("Boeing", "747") 
+
+# car1.move()
+
+# class Person:
+#   def __init__(self, name, age):
+#     self.name = name
+#     self.__age = age
+
+#   def get_age(self):
+#     return self.__age
+
+# p1 = Person("Tobias", 25)
+# print(p1.get_age())
+
+
+# class Person:
+#   def __init__(self, name, salary):
+#     self.name = name
+#     self._salary = salary # Protected property
+
+# p1 = Person("Linus", 50000)
+# print(p1.name)
+# print(p1._salary) # Can access, but shouldn't
