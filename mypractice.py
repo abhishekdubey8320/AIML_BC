@@ -2115,3 +2115,37 @@
 # p1 = Person("Linus", 50000)
 # print(p1.name)
 # print(p1._salary) # Can access, but shouldn't
+
+# thisdict = {
+#     "brand" : "maruti",
+#     "model" : "fronx",
+#     "year"   : 2022
+# }
+
+# # print(thisdict)
+# print(thisdict["model"])
+# print(len(thisdict))
+
+# thisdict = {
+#     "brand" : "ford",
+#     "electric" : False,
+#     "year" : 1964,
+#     "colors" : ["red","white","blue"]
+# }
+
+# print(thisdict)
+#x = thisdict.keys()
+#x = thisdict.values()
+# x = thisdict.get("brand")
+# print(x)
+
+# car = {
+# "brand": "Ford",
+# "model": "Mustang",
+# "year": 1964
+# }
+
+# car["color"] = "white"
+
+# print(car)
+
