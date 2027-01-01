@@ -2149,3 +2149,37 @@
 
 # print(car)
 
+# thisdict = {
+#         "brand": "Maruti",
+#         "model" : "wagnor",
+#         "year"  : 2019,
+#         "color"  : "yellow"
+# }
+
+# thisdict.pop("year")
+# print(thisdict)
+#print all the keys
+# for x in thisdict:
+#     print(x)
+
+# #print all the values
+# for x in thisdict:
+#     print(thisdict[x])
+
+# for x ,y in thisdict.items():
+#     print(x,y)
+# units = 250
+ 
+# total = 0
+# if units <= 100:
+#     #units -= 100
+#     total = 100 * 5
+# elif units >= 200:
+#     units -= 100
+#     total = (100 * 5) + (units - 100) * 7
+# else : 
+#     total = (100 * 5) + (100 * 7) + (units - 200) * 10
+# print("Total : ",total)
+
+
+
